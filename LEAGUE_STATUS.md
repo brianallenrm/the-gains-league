@@ -1,142 +1,140 @@
 # 🏈 The Gains League 2026 • Estado Oficial de la Liga
 
-> **Última actualización:** martes, 27 de octubre de 2026, 1:58:56 p.m. (Semana 7 concluida • Rumbo a Semana 8)
+> **Última actualización:** martes, 3 de noviembre de 2026, 3:53:05 p.m. (Semana 8 concluida • Rumbo a Semana 9)
 > **Liga en Sleeper ID:** `1393074729073520640` | **Formato:** Half PPR / 1 QB, 2 RB, 2 WR, 1 TE, 2 FLEX, 1 K, 1 DEF (10 titulares, 6 banca)
 > **Bolsa Total:** $7,200 MXN ($300 por semana x 14 semanas + $2,700 al Gran Campeón)
-> **Premios Asignados:** $2100 MXN ($300 a MALIK en Sem 1, $300 a Emi69Hb en Sem 2, $300 a SanzFC en Sem 3, $300 a SanzFC en Sem 4, $300 a Bowers en Sem 5, $300 a MALIK en Sem 6, $300 a SanzFC en Sem 7)
+> **Premios Asignados:** $2400 MXN ($300 a MALIK en Sem 1, $300 a Emi69Hb en Sem 2, $300 a SanzFC en Sem 3, $300 a SanzFC en Sem 4, $300 a Bowers en Sem 5, $300 a MALIK en Sem 6, $300 a SanzFC en Sem 7, $300 a SanzFC en Sem 8)
 
 ---
 
 ## 👤 Mi Equipo: **Bowers Rangers** (@brianallenrm)
 
-- **Récord Actual:** **6-1** (85.7%)
+- **Récord Actual:** **7-1** (87.5%)
 - **Posición en la Tabla:** **#2** de 12 equipos (¡Líder de la Liga 👑!)
-- **Puntos a Favor (FPs):** **1048.58 pts** (#2 mejor ofensiva de la liga)
-- **Puntos en Contra:** 922.86 pts
-- **Presupuesto FAAB Restante:** **$74** de $100 iniciales
-- **Racha:** 1L
-- **Próximo Partido (Semana 8):** vs **DonaldTrumpGoat** (4-3)
+- **Puntos a Favor (FPs):** **1212.36 pts** (#2 mejor ofensiva de la liga)
+- **Puntos en Contra:** 1078.54 pts
+- **Presupuesto FAAB Restante:** **$68** de $100 iniciales
+- **Racha:** 1W
+- **Próximo Partido (Semana 9):** vs **DaniAlva08** (2-6)
 
 ### 🌟 Alineación Titular (Starters)
 | Posición | Jugador | Equipo NFL |
 | :--- | :--- | :---: |
 | **QB** | Jared Goff | `DET` |
+| **RB** | Javonte Williams | `DAL` |
 | **RB** | D'Andre Swift | `CHI` |
-| **RB** | J.K. Dobbins | `DEN` |
 | **WR** | Ja'Marr Chase | `CIN` |
 | **WR** | Chris Olave | `NO` |
 | **TE** | Brock Bowers | `LV` |
-| **WR** | Denzel Boston | `CLE` |
-| **RB** | Javonte Williams | `DAL` |
-| **K** | Spencer Shrader | `IND` |
-| **DEF** | Tennessee Titans | `TEN` |
+| **WR** | Rashee Rice | `KC` |
+| **WR** | Parker Washington | `JAX` |
+| **K** | Cam Little | `JAX` |
+| **DEF** | Jacksonville Jaguars | `JAX` |
 
 ### 🪑 Banca (Bench)
 | Posición | Jugador | Equipo NFL |
 | :--- | :--- | :---: |
-| **WR** | Rashee Rice | `KC` |
 | **QB** | Jayden Daniels | `WAS` |
 | **RB** | Kyle Monangai | `CHI` |
-| **WR** | Tyreek Hill | `FA` |
+| **WR** | Denzel Boston | `CLE` |
+| **RB** | J.K. Dobbins | `DEN` |
 | **RB** | Jordan Mason | `MIN` |
-| **WR** | Parker Washington | `JAX` |
-| **WR** | Tank Dell | `HOU` |
 
 ---
 
-## 📊 Tabla General de Posiciones (Semana 7 Concluida)
+## 📊 Tabla General de Posiciones (Semana 8 Concluida)
 
 | # | Equipo | Mánager | Récord | %Vic | Pts Favor | Pts Contra | FAAB | Racha | Estatus |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| 1 | Emi69Hb | @Emi69Hb | **7-0** | 100.0% | 1103.00 | 769.52 | $67 | 7W | 🏆 Playoffs |
-| 2 | **Bowers Rangers** | @brianallenrm | **6-1** | 85.7% | 1048.58 | 922.86 | $74 | 1L | 🏆 Playoffs |
-| 3 | SanzFC | @SanzFC | **5-2** | 71.4% | 1086.78 | 904.96 | $100 | 5W | 🏆 Playoffs |
-| 4 | DonaldTrumpGoat | @DonaldTrumpGoat | **4-3** | 57.1% | 874.14 | 885.62 | $16 | 1W | 🏆 Playoffs |
-| 5 | versace4444 | @versace4444 | **3-4** | 42.9% | 978.74 | 961.70 | $100 | 2W | 🏆 Playoffs |
-| 6 | MALIK BUSINESS | @elchebu | **3-4** | 42.9% | 917.94 | 987.52 | $63 | 1L | 🏆 Playoffs |
-| 7 | Cee Dee’z Nuts | @channels98 | **3-4** | 42.9% | 884.72 | 884.54 | $85 | 1W | — |
-| 8 | Danbengoa | @Danbengoa | **3-4** | 42.9% | 865.18 | 952.32 | $94 | 1L | — |
-| 9 | carloverditraconis | @carloverditraconis | **2-5** | 28.6% | 893.64 | 941.90 | $85 | 2L | — |
-| 10 | DaniAlva08 | @DaniAlva08 | **2-5** | 28.6% | 829.88 | 925.90 | $100 | 4L | — |
-| 11 | Osante | @Osante | **2-5** | 28.6% | 820.86 | 972.14 | $100 | 1W | — |
-| 12 | Carlosso | @Carlosso | **2-5** | 28.6% | 721.58 | 916.06 | $100 | 5L | — |
+| 1 | Emi69Hb | @Emi69Hb | **7-1** | 87.5% | 1216.86 | 899.12 | $67 | 1L | 🏆 Playoffs |
+| 2 | **Bowers Rangers** | @brianallenrm | **7-1** | 87.5% | 1212.36 | 1078.54 | $68 | 1W | 🏆 Playoffs |
+| 3 | SanzFC | @SanzFC | **6-2** | 75.0% | 1255.20 | 983.34 | $100 | 6W | 🏆 Playoffs |
+| 4 | versace4444 | @versace4444 | **4-4** | 50.0% | 1109.34 | 1075.66 | $100 | 3W | 🏆 Playoffs |
+| 5 | MALIK BUSINESS | @elchebu | **4-4** | 50.0% | 1048.22 | 1111.48 | $26 | 1W | 🏆 Playoffs |
+| 6 | Cee Dee’z Nuts | @channels98 | **4-4** | 50.0% | 1031.92 | 1002.70 | $85 | 2W | 🏆 Playoffs |
+| 7 | DonaldTrumpGoat | @DonaldTrumpGoat | **4-4** | 50.0% | 1029.92 | 1049.40 | $14 | 1L | — |
+| 8 | Danbengoa | @Danbengoa | **4-4** | 50.0% | 978.88 | 1048.10 | $94 | 1W | — |
+| 9 | carloverditraconis | @carloverditraconis | **2-6** | 25.0% | 972.02 | 1110.32 | $85 | 3L | — |
+| 10 | Osante | @Osante | **2-6** | 25.0% | 939.02 | 1119.34 | $100 | 1L | — |
+| 11 | DaniAlva08 | @DaniAlva08 | **2-6** | 25.0% | 925.66 | 1039.60 | $100 | 5L | — |
+| 12 | Carlosso | @Carlosso | **2-6** | 25.0% | 845.54 | 1047.34 | $100 | 6L | — |
 
 *Nota: Los primeros 6 lugares avanzan a Playoffs al terminar la Semana 14.*
 
 ---
 
-## ⚔️ Próximos Enfrentamientos (Semana 8)
+## ⚔️ Próximos Enfrentamientos (Semana 9)
 
-- **Matchup #1:** **Danbengoa** (3-4) vs **DaniAlva08** (2-5)
-- **Matchup #2:** **Bowers Rangers** (6-1) vs **DonaldTrumpGoat** (4-3)
-- **Matchup #3:** **carloverditraconis** (2-5) vs **SanzFC** (5-2)
-- **Matchup #4:** **versace4444** (3-4) vs **Emi69Hb** (7-0)
-- **Matchup #5:** **Osante** (2-5) vs **Cee Dee’z Nuts** (3-4)
-- **Matchup #6:** **Carlosso** (2-5) vs **MALIK BUSINESS** (3-4)
+- **Matchup #1:** **Bowers Rangers** (7-1) vs **DaniAlva08** (2-6)
+- **Matchup #2:** **carloverditraconis** (2-6) vs **Danbengoa** (4-4)
+- **Matchup #3:** **versace4444** (4-4) vs **DonaldTrumpGoat** (4-4)
+- **Matchup #4:** **Osante** (2-6) vs **SanzFC** (6-2)
+- **Matchup #5:** **MALIK BUSINESS** (4-4) vs **Emi69Hb** (7-1)
+- **Matchup #6:** **Carlosso** (2-6) vs **Cee Dee’z Nuts** (4-4)
 
 ---
 
 ## 📋 Rosters Completos de los 12 Equipos
 
 ### 1. Emi69Hb (@Emi69Hb)
-- **Récord:** 7-0 | **FPs:** 1103.00 | **FAAB:** $67
-- **Titulares (10):** Bo Nix (QB-DEN), Jaylen Warren (RB-PIT), Cam Skattebo (RB-NYG), Jaxon Smith-Njigba (WR-SEA), Chris Godwin Jr. (WR-TB), Sam LaPorta (TE-DET), DK Metcalf (WR-PIT), Zay Flowers (WR-BAL), Ka'imi Fairbairn (K-HOU), New York Jets (DEF-NYJ)
-- **Banca (4):** Bhayshul Tuten (RB-JAX), Germie Bernard (WR-PIT), Josh Allen (QB-BUF), Tyjae Spears (RB-TEN)
+- **Récord:** 7-1 | **FPs:** 1216.86 | **FAAB:** $67
+- **Titulares (10):** Josh Allen (QB-BUF), Cam Skattebo (RB-NYG), Bhayshul Tuten (RB-JAX), Zay Flowers (WR-BAL), Jaxon Smith-Njigba (WR-SEA), Sam LaPorta (TE-DET), Chris Godwin Jr. (WR-TB), Jugador #0 (NFL-FA), Ka'imi Fairbairn (K-HOU), Jugador #0 (NFL-FA)
+- **Banca (5):** Bo Nix (QB-DEN), Germie Bernard (WR-PIT), DK Metcalf (WR-PIT), Jake Ferguson (TE-DAL), Jaylen Warren (RB-PIT)
 
 ### 2. Bowers Rangers (@brianallenrm)
-- **Récord:** 6-1 | **FPs:** 1048.58 | **FAAB:** $74
-- **Titulares (10):** Jared Goff (QB-DET), D'Andre Swift (RB-CHI), J.K. Dobbins (RB-DEN), Ja'Marr Chase (WR-CIN), Chris Olave (WR-NO), Brock Bowers (TE-LV), Denzel Boston (WR-CLE), Javonte Williams (RB-DAL), Spencer Shrader (K-IND), Tennessee Titans (DEF-TEN)
-- **Banca (7):** Rashee Rice (WR-KC), Jayden Daniels (QB-WAS), Kyle Monangai (RB-CHI), Tyreek Hill (WR-FA), Jordan Mason (RB-MIN), Parker Washington (WR-JAX), Tank Dell (WR-HOU)
+- **Récord:** 7-1 | **FPs:** 1212.36 | **FAAB:** $68
+- **Titulares (10):** Jared Goff (QB-DET), Javonte Williams (RB-DAL), D'Andre Swift (RB-CHI), Ja'Marr Chase (WR-CIN), Chris Olave (WR-NO), Brock Bowers (TE-LV), Rashee Rice (WR-KC), Parker Washington (WR-JAX), Cam Little (K-JAX), Jacksonville Jaguars (DEF-JAX)
+- **Banca (5):** Jayden Daniels (QB-WAS), Kyle Monangai (RB-CHI), Denzel Boston (WR-CLE), J.K. Dobbins (RB-DEN), Jordan Mason (RB-MIN)
 
 ### 3. SanzFC (@SanzFC)
-- **Récord:** 5-2 | **FPs:** 1086.78 | **FAAB:** $100
-- **Titulares (10):** Jordan Love (QB-GB), Bijan Robinson (RB-ATL), Kenneth Walker III (RB-KC), Tetairoa McMillan (WR-CAR), Rome Odunze (WR-CHI), Trey McBride (TE-ARI), Tee Higgins (WR-CIN), Jameson Williams (WR-DET), Chris Boswell (K-PIT), Chicago Bears (DEF-CHI)
-- **Banca (5):** Courtland Sutton (WR-DEN), Terry McLaurin (WR-WAS), Justin Herbert (QB-LAC), Kenny Gainwell (RB-TB), Brock Purdy (QB-SF)
+- **Récord:** 6-2 | **FPs:** 1255.20 | **FAAB:** $100
+- **Titulares (10):** Brock Purdy (QB-SF), Bijan Robinson (RB-ATL), Kenneth Walker III (RB-KC), Tetairoa McMillan (WR-CAR), Rome Odunze (WR-CHI), Trey McBride (TE-ARI), Tee Higgins (WR-CIN), Jameson Williams (WR-DET), Chris Boswell (K-PIT), Washington Commanders (DEF-WAS)
+- **Banca (5):** Courtland Sutton (WR-DEN), Terry McLaurin (WR-WAS), Justin Herbert (QB-LAC), Jordan Love (QB-GB), Kenny Gainwell (RB-TB)
 
-### 4. DonaldTrumpGoat (@DonaldTrumpGoat)
-- **Récord:** 4-3 | **FPs:** 874.14 | **FAAB:** $16
-- **Titulares (10):** Joe Burrow (QB-CIN), Derrick Henry (RB-BAL), Ollie Gordon II (RB-MIA), DeMario Douglas (WR-NE), Justin Jefferson (WR-MIN), Tucker Kraft (TE-GB), Hunter Henry (TE-NE), Malik Washington (WR-MIA), Chase McLaughlin (K-TB), Houston Texans (DEF-HOU)
-- **Banca (7):** MarShawn Lloyd (RB-GB), Kirk Cousins (QB-LV), Alvin Kamara (RB-NO), Kendrick Bourne (WR-ARI), Travis Etienne Jr. (RB-NO), Nico Collins (WR-HOU), Alec Pierce (WR-IND)
+### 4. versace4444 (@versace4444)
+- **Récord:** 4-4 | **FPs:** 1109.34 | **FAAB:** $100
+- **Titulares (10):** Dak Prescott (QB-DAL), Ashton Jeanty (RB-LV), Jonathan Taylor (RB-IND), Drake London (WR-ATL), Garrett Wilson (WR-NYJ), Harold Fannin Jr. (TE-CLE), Ladd McConkey (WR-LAC), Rachaad White (RB-WAS), Tyler Bass (K-BUF), Minnesota Vikings (DEF-MIN)
+- **Banca (5):** Blake Corum (RB-LAR), Brian Thomas Jr. (WR-JAX), Mike Evans (WR-SF), Rico Dowdle (RB-PIT), San Francisco 49ers (DEF-SF)
 
-### 5. versace4444 (@versace4444)
-- **Récord:** 3-4 | **FPs:** 978.74 | **FAAB:** $100
-- **Titulares (10):** Dak Prescott (QB-DAL), Jonathan Taylor (RB-IND), Ashton Jeanty (RB-LV), Drake London (WR-ATL), Garrett Wilson (WR-NYJ), Harold Fannin Jr. (TE-CLE), Blake Corum (RB-LAR), Rico Dowdle (RB-PIT), Jugador #0 (NFL-FA), San Francisco 49ers (DEF-SF)
-- **Banca (6):** Brian Thomas Jr. (WR-JAX), Ladd McConkey (WR-LAC), Mike Evans (WR-SF), Tyler Bass (K-BUF), Rachaad White (RB-WAS), Minnesota Vikings (DEF-MIN)
+### 5. MALIK BUSINESS (@elchebu)
+- **Récord:** 4-4 | **FPs:** 1048.22 | **FAAB:** $26
+- **Titulares (10):** Caleb Williams (QB-CHI), Chase Brown (RB-CIN), Quinshon Judkins (RB-CLE), Puka Nacua (WR-LAR), Kendrick Bourne (WR-ARI), Dalton Kincaid (TE-BUF), KC Concepcion Jr. (WR-CLE), Ryan Flournoy (WR-DAL), Spencer Shrader (K-IND), Pittsburgh Steelers (DEF-PIT)
+- **Banca (7):** Malik Nabers (WR-NYG), Emeka Egbuka (WR-TB), Jadarian Price (RB-SEA), David Montgomery (RB-HOU), Romeo Doubs (WR-NE), Isaiah Likely (TE-NYG), New England Patriots (DEF-NE)
 
-### 6. MALIK BUSINESS (@elchebu)
-- **Récord:** 3-4 | **FPs:** 917.94 | **FAAB:** $63
-- **Titulares (10):** Caleb Williams (QB-CHI), Chase Brown (RB-CIN), Quinshon Judkins (RB-CLE), Puka Nacua (WR-LAR), Malik Nabers (WR-NYG), Isaiah Likely (TE-NYG), Kendre Miller (RB-NO), David Montgomery (RB-HOU), Eddy Pineiro (K-SF), Pittsburgh Steelers (DEF-PIT)
-- **Banca (6):** Emeka Egbuka (WR-TB), Tyler Shough (QB-NO), Jadarian Price (RB-SEA), Romeo Doubs (WR-NE), Dameon Pierce (RB-PHI), New England Patriots (DEF-NE)
+### 6. Cee Dee’z Nuts (@channels98)
+- **Récord:** 4-4 | **FPs:** 1031.92 | **FAAB:** $85
+- **Titulares (10):** Trevor Lawrence (QB-JAX), Chuba Hubbard (RB-CAR), Bucky Irving (RB-TB), CeeDee Lamb (WR-DAL), DJ Moore (WR-BUF), T.J. Hockenson (TE-MIN), Stefon Diggs (WR-WAS), Omarion Hampton (RB-LAC), Brandon Aubrey (K-DAL), Seattle Seahawks (DEF-SEA)
+- **Banca (6):** Colston Loveland (TE-CHI), Jacory Croskey-Merritt (RB-WAS), Seth McGowan (RB-IND), Keenan Allen (WR-IND), Patrick Mahomes (QB-KC), Zach Charbonnet (RB-SEA)
 
-### 7. Cee Dee’z Nuts (@channels98)
-- **Récord:** 3-4 | **FPs:** 884.72 | **FAAB:** $85
-- **Titulares (10):** Patrick Mahomes (QB-KC), Chuba Hubbard (RB-CAR), Bucky Irving (RB-TB), CeeDee Lamb (WR-DAL), Keenan Allen (WR-IND), Colston Loveland (TE-CHI), T.J. Hockenson (TE-MIN), Christian Kirk (WR-SF), Brandon Aubrey (K-DAL), Seattle Seahawks (DEF-SEA)
-- **Banca (6):** Omarion Hampton (RB-LAC), Jacory Croskey-Merritt (RB-WAS), Stefon Diggs (WR-WAS), DJ Moore (WR-BUF), Trevor Lawrence (QB-JAX), Zach Charbonnet (RB-SEA)
+### 7. DonaldTrumpGoat (@DonaldTrumpGoat)
+- **Récord:** 4-4 | **FPs:** 1029.92 | **FAAB:** $14
+- **Titulares (10):** Joe Burrow (QB-CIN), Derrick Henry (RB-BAL), Ollie Gordon II (RB-MIA), Nico Collins (WR-HOU), Justin Jefferson (WR-MIN), Tucker Kraft (TE-GB), Hunter Henry (TE-NE), Malik Washington (WR-MIA), Chase McLaughlin (K-TB), Cincinnati Bengals (DEF-CIN)
+- **Banca (7):** Emanuel Wilson (RB-SEA), Caleb Douglas (WR-MIA), Alvin Kamara (RB-NO), Travis Etienne Jr. (RB-NO), Alec Pierce (WR-IND), DeMario Douglas (WR-NE), Houston Texans (DEF-HOU)
 
 ### 8. Danbengoa (@Danbengoa)
-- **Récord:** 3-4 | **FPs:** 865.18 | **FAAB:** $94
-- **Titulares (10):** C.J. Stroud (QB-HOU), Aaron Jones Sr. (RB-MIN), Kyren Williams (RB-LAR), Xavier Worthy (WR-KC), Josh Downs (WR-IND), George Kittle (TE-SF), Braelon Allen (RB-NYJ), Juwan Johnson (TE-NO), Tyler Loop (K-BAL), Cleveland Browns (DEF-CLE)
-- **Banca (5):** Marvin Harrison Jr. (WR-HOU), Kyler Murray (QB-MIN), Jakobi Meyers (WR-JAX), James Cook III (RB-BUF), Breece Hall (RB-NYJ)
+- **Récord:** 4-4 | **FPs:** 978.88 | **FAAB:** $94
+- **Titulares (10):** Kyler Murray (QB-MIN), Aaron Jones Sr. (RB-MIN), Kyren Williams (RB-LAR), Xavier Worthy (WR-KC), Josh Downs (WR-IND), Mason Taylor (TE-NYJ), Braelon Allen (RB-NYJ), James Cook III (RB-BUF), Tyler Loop (K-BAL), Cleveland Browns (DEF-CLE)
+- **Banca (5):** Marvin Harrison Jr. (WR-HOU), George Kittle (TE-SF), Juwan Johnson (TE-NO), Breece Hall (RB-NYJ), C.J. Stroud (QB-HOU)
 
 ### 9. carloverditraconis (@carloverditraconis)
-- **Récord:** 2-5 | **FPs:** 893.64 | **FAAB:** $85
-- **Titulares (10):** Matthew Stafford (QB-LAR), Christian McCaffrey (RB-SF), RJ Harvey (RB-DEN), Michael Wilson (WR-ARI), Carnell Tate (WR-TEN), Dallas Goedert (TE-PHI), Jaylin Noel (WR-HOU), A.J. Brown (WR-NE), Will Reichard (K-MIN), Denver Broncos (DEF-DEN)
-- **Banca (7):** Keon Coleman (WR-BUF), Omar Cooper Jr. (WR-NYJ), Jonah Coleman (RB-DEN), Davante Adams (WR-LAR), Jason Myers (K-SEA), Pat Freiermuth (TE-PIT), Brian Robinson Jr. (RB-ATL)
+- **Récord:** 2-6 | **FPs:** 972.02 | **FAAB:** $85
+- **Titulares (10):** Matthew Stafford (QB-LAR), Samaje Perine (RB-CIN), Jonah Coleman (RB-DEN), Michael Wilson (WR-ARI), Keon Coleman (WR-BUF), Dallas Goedert (TE-PHI), Omar Cooper Jr. (WR-NYJ), Darius Cooper (WR-PHI), Will Reichard (K-MIN), Denver Broncos (DEF-DEN)
+- **Banca (8):** RJ Harvey (RB-DEN), Jaylin Noel (WR-HOU), Carnell Tate (WR-TEN), Davante Adams (WR-LAR), Jason Myers (K-SEA), Christian McCaffrey (RB-SF), A.J. Brown (WR-NE), Pat Freiermuth (TE-PIT)
 
-### 10. DaniAlva08 (@DaniAlva08)
-- **Récord:** 2-5 | **FPs:** 829.88 | **FAAB:** $100
+### 10. Osante (@Osante)
+- **Récord:** 2-6 | **FPs:** 939.02 | **FAAB:** $100
+- **Titulares (10):** Drake Maye (QB-NE), Tony Pollard (RB-TEN), Rhamondre Stevenson (RB-NE), Christian Watson (WR-GB), Tre Tucker (WR-LV), Mark Andrews (TE-BAL), Wan'Dale Robinson (WR-TEN), Jordan Addison (WR-MIN), Nick Folk (K-ATL), Kansas City Chiefs (DEF-KC)
+- **Banca (5):** Roschon Johnson (RB-CHI), Efton Chism III (WR-NE), Saquon Barkley (RB-PHI), Dalton Schultz (TE-HOU), Detroit Lions (DEF-DET)
+
+### 11. DaniAlva08 (@DaniAlva08)
+- **Récord:** 2-6 | **FPs:** 925.66 | **FAAB:** $100
 - **Titulares (10):** Aaron Rodgers (QB-PIT), Jahmyr Gibbs (RB-DET), TreVeyon Henderson (RB-NE), George Pickens (WR-DAL), Makai Lemon (WR-PHI), Tyler Warren (TE-IND), Luther Burden III (WR-CHI), Rashid Shaheed (WR-SEA), Jake Bates (K-DET), Los Angeles Rams (DEF-LAR)
 - **Banca (5):** Jonathon Brooks (RB-CAR), Jalen Coker (WR-CAR), Lamar Jackson (QB-BAL), DeVonta Smith (WR-PHI), Brenton Strange (TE-JAX)
 
-### 11. Osante (@Osante)
-- **Récord:** 2-5 | **FPs:** 820.86 | **FAAB:** $100
-- **Titulares (10):** Drake Maye (QB-NE), Tony Pollard (RB-TEN), Rhamondre Stevenson (RB-NE), Christian Watson (WR-GB), Tre Tucker (WR-LV), Mark Andrews (TE-BAL), Roschon Johnson (RB-CHI), Jordan Addison (WR-MIN), Nick Folk (K-ATL), Kansas City Chiefs (DEF-KC)
-- **Banca (5):** Efton Chism III (WR-NE), Saquon Barkley (RB-PHI), Dalton Schultz (TE-HOU), Wan'Dale Robinson (WR-TEN), Detroit Lions (DEF-DET)
-
 ### 12. Carlosso (@Carlosso)
-- **Récord:** 2-5 | **FPs:** 721.58 | **FAAB:** $100
-- **Titulares (10):** Bryce Young (QB-CAR), Woody Marks (RB-HOU), Tyler Allgeier (RB-ARI), Laquon Treadwell (WR-IND), Jaylen Waddle (WR-DEN), Travis Kelce (TE-KC), Matthew Golden (WR-GB), Khalil Shakir (WR-BUF), Cameron Dicker (K-LAC), Baltimore Ravens (DEF-BAL)
-- **Banca (6):** Devaughn Vele (WR-NO), Jaxson Dart (QB-NYG), Jeremiyah Love (RB-ARI), Josh Jacobs (RB-GB), Jalen Hurts (QB-PHI), Amon-Ra St. Brown (WR-DET)
+- **Récord:** 2-6 | **FPs:** 845.54 | **FAAB:** $100
+- **Titulares (10):** Bryce Young (QB-CAR), Josh Jacobs (RB-GB), Jeremiyah Love (RB-ARI), Amon-Ra St. Brown (WR-DET), Jaylen Waddle (WR-DEN), Travis Kelce (TE-KC), Matthew Golden (WR-GB), Khalil Shakir (WR-BUF), Cameron Dicker (K-LAC), Baltimore Ravens (DEF-BAL)
+- **Banca (6):** Devaughn Vele (WR-NO), Woody Marks (RB-HOU), Jaxson Dart (QB-NYG), Laquon Treadwell (WR-IND), Jalen Hurts (QB-PHI), Tyler Allgeier (RB-ARI)
 
 ---
 
@@ -146,31 +144,31 @@
 
 | # | Jugador | Pos | Equipo | Reclamos NFL | Disponibilidad en The Gains League |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| 1 | **Caleb Douglas** | WR | `MIA` | +1,159,152 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 2 | **Jacksonville Jaguars** | DEF | `JAX` | +902,220 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 3 | **New England Patriots** | DEF | `NE` | +571,340 | 🔴 Tomado por MALIK BUSINESS (elchebu) |
-| 4 | **Seth McGowan** | RB | `IND` | +537,520 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 5 | **KC Concepcion Jr.** | WR | `CLE` | +487,512 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 6 | **Brenton Strange** | TE | `JAX` | +386,496 | 🔴 Tomado por DaniAlva08 (DaniAlva08) |
-| 7 | **Jonah Coleman** | RB | `DEN` | +284,372 | 🔴 Tomado por carloverditraconis (carloverditraconis) |
-| 8 | **Ryan Flournoy** | WR | `DAL` | +262,768 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 9 | **Tampa Bay Buccaneers** | DEF | `TB` | +260,415 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 10 | **Kaelon Black** | RB | `SF` | +257,026 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 11 | **Omar Cooper Jr.** | WR | `NYJ` | +246,256 | 🔴 Tomado por carloverditraconis (carloverditraconis) |
-| 12 | **Tre Tucker** | WR | `LV` | +239,838 | 🔴 Tomado por Osante (Osante) |
-| 13 | **Chase McLaughlin** | K | `TB` | +233,128 | 🔴 Tomado por DonaldTrumpGoat (DonaldTrumpGoat) |
-| 14 | **Washington Commanders** | DEF | `WAS` | +230,132 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 15 | **Devin Singletary** | RB | `NYG` | +211,833 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 16 | **Elijah Mitchell** | RB | `PHI` | +192,546 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 17 | **Hunter Henry** | TE | `NE` | +159,792 | 🔴 Tomado por DonaldTrumpGoat (DonaldTrumpGoat) |
-| 18 | **Makai Lemon** | WR | `PHI` | +155,044 | 🔴 Tomado por DaniAlva08 (DaniAlva08) |
-| 19 | **Kirk Cousins** | QB | `LV` | +145,640 | 🔴 Tomado por DonaldTrumpGoat (DonaldTrumpGoat) |
-| 20 | **Mason Taylor** | TE | `NYJ` | +131,885 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
-| 21 | **Keon Coleman** | WR | `BUF` | +131,355 | 🔴 Tomado por carloverditraconis (carloverditraconis) |
-| 22 | **Rachaad White** | RB | `WAS` | +125,916 | 🔴 Tomado por versace4444 (versace4444) |
-| 23 | **Tyler Bass** | K | `BUF` | +121,705 | 🔴 Tomado por versace4444 (versace4444) |
-| 24 | **Jakobi Meyers** | WR | `JAX` | +119,466 | 🔴 Tomado por Danbengoa (Danbengoa) |
-| 25 | **Dylan Sampson** | RB | `CLE` | +117,515 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 1 | **Adonai Mitchell** | WR | `NYJ` | +1,416,376 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 2 | **Tyler Allgeier** | RB | `ARI` | +1,150,445 | 🔴 Tomado por Carlosso (Carlosso) |
+| 3 | **Gardner Minshew II** | QB | `ARI` | +876,696 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 4 | **Emmett Johnson** | RB | `KC` | +637,551 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 5 | **Devin Singletary** | RB | `NYG` | +625,950 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 6 | **Houston Texans** | DEF | `HOU` | +485,300 | 🔴 Tomado por DonaldTrumpGoat (DonaldTrumpGoat) |
+| 7 | **Detroit Lions** | DEF | `DET` | +396,864 | 🔴 Tomado por Osante (Osante) |
+| 8 | **Tyler Bass** | K | `BUF` | +323,185 | 🔴 Tomado por versace4444 (versace4444) |
+| 9 | **Mike Gesicki** | TE | `CIN` | +266,804 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 10 | **Malik Willis** | QB | `MIA` | +249,970 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 11 | **Ryan Flournoy** | WR | `DAL` | +241,552 | 🔴 Tomado por MALIK BUSINESS (elchebu) |
+| 12 | **Malik Washington** | WR | `MIA` | +240,328 | 🔴 Tomado por DonaldTrumpGoat (DonaldTrumpGoat) |
+| 13 | **Cairo Santos** | K | `CHI` | +196,336 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 14 | **Treylon Burks** | WR | `WAS` | +194,054 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 15 | **Chris Rodriguez Jr.** | RB | `JAX` | +190,593 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 16 | **San Francisco 49ers** | DEF | `SF` | +175,062 | 🔴 Tomado por versace4444 (versace4444) |
+| 17 | **New Orleans Saints** | DEF | `NO` | +174,855 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 18 | **Kenny Gainwell** | RB | `TB` | +154,728 | 🔴 Tomado por SanzFC (SanzFC) |
+| 19 | **Jadarian Price** | RB | `SEA` | +148,851 | 🔴 Tomado por MALIK BUSINESS (elchebu) |
+| 20 | **Dylan Sampson** | RB | `CLE` | +144,725 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 21 | **New York Giants** | DEF | `NYG` | +140,256 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 22 | **Sione Vaki** | RB | `DET` | +140,196 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 23 | **Kirk Cousins** | QB | `LV` | +134,752 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
+| 24 | **Jake Bates** | K | `DET` | +106,968 | 🔴 Tomado por DaniAlva08 (DaniAlva08) |
+| 25 | **Mike Washington Jr.** | RB | `LV` | +104,776 | 🟢 **DISPONIBLE (Agente Libre / Waivers)** |
 
 ---
 
@@ -178,39 +176,45 @@
 
 | # | Jugador | Pos | Equipo | Cortes NFL | Estatus en The Gains League |
 | :-: | :--- | :-: | :-: | :-: | :--- |
-| 1 | **Cleveland Browns** | DEF | `CLE` | -626,416 | En roster de Danbengoa (Danbengoa) |
-| 2 | **Tyler Higbee** | TE | `LAR` | -557,775 | ⚪ Agente Libre |
-| 3 | **Roschon Johnson** | RB | `CHI` | -555,984 | En roster de Osante (Osante) |
-| 4 | **Konata Mumpfield** | WR | `LAR` | -517,491 | ⚪ Agente Libre |
-| 5 | **Houston Texans** | DEF | `HOU` | -343,340 | En roster de DonaldTrumpGoat (DonaldTrumpGoat) |
-| 6 | **Darius Cooper** | WR | `PHI` | -290,437 | ⚪ Agente Libre |
-| 7 | **New York Jets** | DEF | `NYJ` | -272,182 | En roster de Emi69Hb (Emi69Hb) |
-| 8 | **Kyler Murray** | QB | `MIN` | -245,648 | En roster de Danbengoa (Danbengoa) |
-| 9 | **Dameon Pierce** | RB | `PHI` | -242,832 | En roster de MALIK BUSINESS (elchebu) |
-| 10 | **C.J. Stroud** | QB | `HOU` | -221,802 | En roster de Danbengoa (Danbengoa) |
-| 11 | **San Francisco 49ers** | DEF | `SF` | -218,745 | En roster de versace4444 (versace4444) |
-| 12 | **MarShawn Lloyd** | RB | `GB` | -187,560 | En roster de DonaldTrumpGoat (DonaldTrumpGoat) |
-| 13 | **Michael Mayer** | TE | `LV` | -178,659 | ⚪ Agente Libre |
-| 14 | **Tyler Allgeier** | RB | `ARI` | -144,910 | En roster de Carlosso (Carlosso) |
-| 15 | **Xavier Worthy** | WR | `KC` | -136,935 | En roster de Danbengoa (Danbengoa) |
+| 1 | **Emanuel Wilson** | RB | `SEA` | -1,003,635 | En roster de DonaldTrumpGoat (DonaldTrumpGoat) |
+| 2 | **Washington Commanders** | DEF | `WAS` | -516,992 | En roster de SanzFC (SanzFC) |
+| 3 | **Tyler Loop** | K | `BAL` | -401,322 | En roster de Danbengoa (Danbengoa) |
+| 4 | **New England Patriots** | DEF | `NE` | -375,508 | En roster de MALIK BUSINESS (elchebu) |
+| 5 | **Lamar Jackson** | QB | `BAL` | -305,408 | En roster de DaniAlva08 (DaniAlva08) |
+| 6 | **Kendrick Bourne** | WR | `ARI` | -245,223 | En roster de MALIK BUSINESS (elchebu) |
+| 7 | **Keon Coleman** | WR | `BUF` | -237,591 | En roster de carloverditraconis (carloverditraconis) |
+| 8 | **Omar Cooper Jr.** | WR | `NYJ` | -226,552 | En roster de carloverditraconis (carloverditraconis) |
+| 9 | **Tyler Higbee** | TE | `LAR` | -216,405 | ⚪ Agente Libre |
+| 10 | **Cleveland Browns** | DEF | `CLE` | -171,269 | En roster de Danbengoa (Danbengoa) |
+| 11 | **Konata Mumpfield** | WR | `LAR` | -169,569 | ⚪ Agente Libre |
+| 12 | **Chris Boswell** | K | `PIT` | -163,760 | En roster de SanzFC (SanzFC) |
+| 13 | **Mark Andrews** | TE | `BAL` | -163,539 | En roster de Osante (Osante) |
+| 14 | **Elijah Mitchell** | RB | `PHI` | -153,297 | ⚪ Agente Libre |
+| 15 | **Dameon Pierce** | RB | `PHI` | -149,408 | ⚪ Agente Libre |
 
 ---
 
 ## 🔄 Transacciones Recientes de la Liga
 
-- **[26 oct] Emi69Hb (@Emi69Hb)**: ➖ Cortó: Dontayvion Wicks *(Tipo: free_agent)*
-- **[23 oct] Cee Dee’z Nuts (@channels98)**: ➕ Agregó: Christian Kirk | ➖ Cortó: Emanuel Wilson *(Tipo: free_agent)*
-- **[24 oct] Osante (@Osante)**: ➕ Agregó: Wan'Dale Robinson *(Tipo: waiver)*
-- **[22 oct] Osante (@Osante)**: ➕ Agregó: Roschon Johnson | ➖ Cortó: Mike Gesicki *(Tipo: free_agent)*
-- **[22 oct] Osante (@Osante)**: ➕ Agregó: Jordan Addison | ➖ Cortó: Jake Ferguson *(Tipo: free_agent)*
-- **[24 oct] Osante (@Osante)**: ➕ Agregó: Wan'Dale Robinson | ➖ Cortó: Dalton Kincaid *(Tipo: waiver)*
-- **[22 oct] Cee Dee’z Nuts (@channels98)**: ➕ Agregó: Zach Charbonnet | ➖ Cortó: Wan'Dale Robinson *(Tipo: free_agent)*
-- **[21 oct] Emi69Hb (@Emi69Hb)**: ➕ Agregó: Chris Godwin Jr. | ➖ Cortó: Emmett Johnson *(Tipo: free_agent)*
-- **[22 oct] Cee Dee’z Nuts (@channels98)**: ➕ Agregó: Wan'Dale Robinson *(Tipo: waiver)*
-- **[21 oct] carloverditraconis (@carloverditraconis)**: ➕ Agregó: Omar Cooper Jr. *(Tipo: free_agent)*
-- **[21 oct] DonaldTrumpGoat (@DonaldTrumpGoat)**: ➕ Agregó: Chase McLaughlin | ➖ Cortó: Cam Little *(Tipo: free_agent)*
-- **[21 oct] Bowers Rangers (@brianallenrm)**: ➕ Agregó: Tennessee Titans *(Tipo: free_agent)*
-- **[21 oct] Bowers Rangers (@brianallenrm)**: ➕ Agregó: Tank Dell | ➖ Cortó: Jacksonville Jaguars *(Tipo: free_agent)*
+- **[3 nov] Emi69Hb (@Emi69Hb)**: ➖ Cortó: New York Jets *(Tipo: free_agent)*
+- **[3 nov] Emi69Hb (@Emi69Hb)**: ➖ Cortó: Evan McPherson *(Tipo: free_agent)*
+- **[1 nov] MALIK BUSINESS (@elchebu)**: ➕ Agregó: Kendrick Bourne | ➖ Cortó: Tyler Shough *(Tipo: free_agent)*
+- **[31 oct] carloverditraconis (@carloverditraconis)**: ➕ Agregó: Darius Cooper *(Tipo: free_agent)*
+- **[31 oct] carloverditraconis (@carloverditraconis)**: ➖ Cortó: Xavier Hutchinson *(Tipo: free_agent)*
+- **[31 oct] carloverditraconis (@carloverditraconis)**: ➕ Agregó: Xavier Hutchinson *(Tipo: free_agent)*
+- **[31 oct] carloverditraconis (@carloverditraconis)**: ➕ Agregó: Samaje Perine *(Tipo: free_agent)*
+- **[31 oct] carloverditraconis (@carloverditraconis)**: ➖ Cortó: Kendre Miller *(Tipo: free_agent)*
+- **[31 oct] carloverditraconis (@carloverditraconis)**: ➕ Agregó: Kendre Miller *(Tipo: free_agent)*
+- **[30 oct] Emi69Hb (@Emi69Hb)**: ➕ Agregó: Jake Ferguson *(Tipo: free_agent)*
+- **[30 oct] Emi69Hb (@Emi69Hb)**: ➖ Cortó: Tyjae Spears *(Tipo: free_agent)*
+- **[30 oct] MALIK BUSINESS (@elchebu)**: ➕ Agregó: Ryan Flournoy | ➖ Cortó: Eddy Pineiro *(Tipo: free_agent)*
+- **[29 oct] Danbengoa (@Danbengoa)**: ➕ Agregó: Mason Taylor | ➖ Cortó: Jakobi Meyers *(Tipo: free_agent)*
+- **[29 oct] SanzFC (@SanzFC)**: ➕ Agregó: Washington Commanders | ➖ Cortó: Chicago Bears *(Tipo: free_agent)*
+- **[29 oct] MALIK BUSINESS (@elchebu)**: ➕ Agregó: Dalton Kincaid | ➖ Cortó: Kendre Miller *(Tipo: free_agent)*
+- **[30 oct] MALIK BUSINESS (@elchebu)**: ➕ Agregó: Spencer Shrader | ➖ Cortó: Dameon Pierce *(Tipo: waiver)*
+- **[28 oct] carloverditraconis (@carloverditraconis)**: ➖ Cortó: Brian Robinson Jr. *(Tipo: free_agent)*
+- **[28 oct] Cee Dee’z Nuts (@channels98)**: ➕ Agregó: Seth McGowan | ➖ Cortó: Christian Kirk *(Tipo: free_agent)*
+- **[28 oct] DonaldTrumpGoat (@DonaldTrumpGoat)**: ➕ Agregó: Cincinnati Bengals | ➖ Cortó: Kirk Cousins *(Tipo: free_agent)*
 
 ---
 
