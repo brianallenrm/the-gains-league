@@ -107,6 +107,17 @@ Cada vez que uno de los dos agentes trabaje en el proyecto o termine una tarea, 
 - **Archivos tocados**: `ESPNAPIService.swift` (ambas copias).
 - **Pendiente**: (1) orden de los jugadores en ESPN se ve raro (revisar `slotPositionName`/`parseRosterEntries` en `ESPNAPIService.swift`); (2) Yahoo: esperando aprobación del Client ID (1-2 semanas); páginas puente ya publicadas en the-gains-league.vercel.app; (3) soportar varias ligas ESPN sin pedir League ID.
 
+### [2026-11-10 22:10] — Antigravity
+- **Qué se hizo**:
+  1. Concluida la Semana 9 de la NFL y transición completa a la Semana 10.
+  2. **Bowers Rangers** (equipo de Brian) es el nuevo **Líder en Solitario (8-1)** tras derrotar 165.00 a 88.20 a DaniAlva08, y beneficiarse de la caída de Emi69Hb (7-2).
+  3. **Premios de la Semana 9**: SanzFC gana su 5to Mr. Olympia ($300 MXN con 188.98 FPs, acumulando $1,500 MXN). DaniAlva08 cae al sótano con 88.20 FPs (6ta derrota consecutiva; sin mención de burpees). Bolsa total repartida asciende a $2,700 MXN.
+  4. Actualizado `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js` (historias y cartelera Semana 10, recap Semana 9, descarga en alta resolución con filename Semana 9).
+  5. Regenerados `LEAGUE_STATUS.md` y `league_snapshot.json` sincronizados con Sleeper.
+  6. Build verificado y desplegado a GitHub/Vercel en branch `main`.
+- **Archivos tocados**: `LEAGUE_STATUS.md`, `league_snapshot.json`, `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js`.
+- **Estado de compilación**: `vite build` 100% exitoso.
+
 ### [2026-10-06 23:10] — Claude
 - **Qué se hizo**: Yahoo exige Redirect URI `https`. Se añadió `public/yahoo-callback.html` (puente que reenvía `?code=...` a `fantasypulse://yahoo-callback`) y `public/fantasy-pulse/index.html` (página informativa). `YahooAPIService.redirectUri` ahora es `https://the-gains-league.vercel.app/yahoo-callback.html` (ambas copias). `ASWebAuthenticationSession` sigue con `callbackURLScheme: "fantasypulse"`.
 - **Archivos tocados**: `public/yahoo-callback.html`, `public/fantasy-pulse/index.html`, `FantasyWidget/{FantasyWidget,FantasyWidgetExtension}/YahooAPIService.swift`, `FantasyWidget/FantasyWidget/WebAuthViews.swift`.
