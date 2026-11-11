@@ -13,54 +13,108 @@ function getMatchupFlavor(mid, tA, tB, week = 4) {
     (tA?.rosterId === r1 && tB?.rosterId === r2) || (tA?.rosterId === r2 && tB?.rosterId === r1);
 
   // ==========================================
-  // SEMANA 9 (CARTELERA ESTELAR)
+  // SEMANA 10 (CARTELERA ESTELAR)
   // ==========================================
-  if (week === 9) {
-    // Bowers Rangers (7-1) vs DaniAlva08 (2-6)
-    if (hasRosters(1, 12) || mid == 1) {
+  if (week === 10) {
+    // carloverditraconis (2-7) vs DaniAlva08 (2-7)
+    if (hasRosters(6, 12) || mid == 1) {
       return {
-        tag: '🚀 Duelo de Contrastes',
-        subtitle: `${recordHeader} • Bowers Rangers busca afianzar el liderato general ante DaniAlva08, necesitado de cortar una racha de 5 caídas consecutivas`,
+        tag: '⚔️ Duelo a Muerte en el Fondo',
+        subtitle: `${recordHeader} • Duelo crucial por el honor: ambos con 2-7 buscando salir del fondo y evitar caer en el sótano general`,
+        glowClass: 'glow-slate'
+      };
+    }
+    // Bowers Rangers (8-1) vs versace4444 (5-4)
+    if (hasRosters(1, 5) || mid == 2) {
+      return {
+        tag: '🚀 Choque de Rachas',
+        subtitle: `${recordHeader} • El súper líder en solitario Bowers Rangers (8-1) pone a prueba su racha ante un versace4444 encendido con 4 victorias consecutivas`,
         glowClass: 'glow-gold'
       };
     }
-    // carloverditraconis (2-6) vs Danbengoa (4-4)
-    if (hasRosters(6, 7) || mid == 2) {
+    // Osante (2-7) vs Danbengoa (5-4)
+    if (hasRosters(4, 7) || mid == 3) {
       return {
-        tag: '⚔️ Choque Directo de Playoff',
-        subtitle: `${recordHeader} • Danbengoa (4-4) defiende el corte clasificatorio ante un carloverditraconis urgido tras caer al sótano de Semana 8`,
+        tag: '🛡️ Batalla de Playoff',
+        subtitle: `${recordHeader} • Danbengoa (5-4) busca afianzarse en zona de postemporada ante un Osante obligado a ganar para no despedirse del torneo`,
         glowClass: 'glow-blue'
       };
     }
-    // versace4444 (4-4) vs DonaldTrumpGoat (4-4)
-    if (hasRosters(5, 8) || mid == 3) {
+    // MALIK BUSINESS (5-4) vs DonaldTrumpGoat (4-5)
+    if (hasRosters(3, 8) || mid == 4) {
       return {
-        tag: '👑 Duelo por la Gloria',
-        subtitle: `${recordHeader} • Empate 4-4 en la tabla: versace4444 llega crecido con 3 victorias seguidas ante el Campeón DonaldTrumpGoat buscando revancha`,
+        tag: '👑 Reto al Campeón',
+        subtitle: `${recordHeader} • MALIK BUSINESS (Top 6) defiende su lugar en playoffs frente al Campeón DonaldTrumpGoat, que necesita una victoria urgente`,
         glowClass: 'glow-purple'
       };
     }
-    // Osante (2-6) vs SanzFC (6-2)
-    if (hasRosters(4, 9) || mid == 4) {
+    // Carlosso (2-7) vs SanzFC (7-2)
+    if (hasRosters(2, 9) || mid == 5) {
       return {
-        tag: '💣 Frenar a la Bestia',
-        subtitle: `${recordHeader} • Osante encara el reto más difícil de la temporada ante SanzFC, enrachado con 6 victorias consecutivas y 4 trofeos Mr. Olympia`,
+        tag: '💣 Frenar al Pentacampeón',
+        subtitle: `${recordHeader} • Carlosso tiene la misión casi imposible de frenar la aplanadora de SanzFC, con 7 triunfos al hilo y 5 trofeos Mr. Olympia`,
         glowClass: 'glow-emerald'
       };
     }
-    // MALIK BUSINESS (4-4) vs Emi69Hb (7-1)
-    if (hasRosters(3, 11) || mid == 5) {
+    // Cee Dee'z Nuts (5-4) vs Emi69Hb (7-2)
+    if (hasRosters(10, 11) || mid == 6) {
       return {
-        tag: '⚡ Choque de Alto Voltaje',
-        subtitle: `${recordHeader} • MALIK BUSINESS (#5) reta a Emi69Hb (#1), herido tras perder su paso perfecto en Semana 8 en una batalla imperdible`,
+        tag: '⚡ Choque de Titanes',
+        subtitle: `${recordHeader} • Cee Dee’z Nuts llega encendido con 3 victorias seguidas para medir fuerzas ante un Emi69Hb que busca romper su racha de 2 tropiezos`,
+        glowClass: 'glow-cyan'
+      };
+    }
+  }
+
+  // ==========================================
+  // SEMANA 9 (RECAP HISTÓRICO)
+  // ==========================================
+  if (week === 9) {
+    // Bowers Rangers (165.00) vs DaniAlva08 (88.20)
+    if (hasRosters(1, 12) || mid == 1) {
+      return {
+        tag: '🚀 Trono en Solitario (8-1)',
+        subtitle: `${recordHeader} • Dominio total de Bowers Rangers (165.00) ante DaniAlva08 (88.20) para adueñarse de la cima absoluta de la liga`,
         glowClass: 'glow-gold'
       };
     }
-    // Carlosso (2-6) vs Cee Dee'z Nuts (4-4)
+    // carloverditraconis (113.82) vs Danbengoa (128.16)
+    if (hasRosters(6, 7) || mid == 2) {
+      return {
+        tag: '⚔️ Choque Directo de Playoff',
+        subtitle: `${recordHeader} • Danbengoa (128.16) sumó un triunfo de oro ante carloverditraconis (113.82) para trepar al 5-4 en la tabla`,
+        glowClass: 'glow-blue'
+      };
+    }
+    // versace4444 (115.20) vs DonaldTrumpGoat (101.52)
+    if (hasRosters(5, 8) || mid == 3) {
+      return {
+        tag: '👑 4ta Victoria Consecutiva',
+        subtitle: `${recordHeader} • versace4444 (115.20) extendió su racha ganadora superando al Campeón DonaldTrumpGoat (101.52) y escalando al 4to puesto`,
+        glowClass: 'glow-purple'
+      };
+    }
+    // Osante (121.86) vs SanzFC (188.98)
+    if (hasRosters(4, 9) || mid == 4) {
+      return {
+        tag: '💣 Pentacampeón de Mr. Olympia',
+        subtitle: `${recordHeader} • SanzFC reventó los marcadores con 188.98 FPs para vencer a Osante (121.86), sumar su 5to premio de $300 MXN y llegar a 7 triunfos al hilo`,
+        glowClass: 'glow-gold'
+      };
+    }
+    // MALIK BUSINESS (118.66) vs Emi69Hb (89.16)
+    if (hasRosters(3, 11) || mid == 5) {
+      return {
+        tag: '⚡ Golpe de Autoridad',
+        subtitle: `${recordHeader} • MALIK BUSINESS (118.66) superó a Emi69Hb (89.16) y le propinó su segundo tropiezo consecutivo metiéndose a zona de playoffs`,
+        glowClass: 'glow-emerald'
+      };
+    }
+    // Carlosso (119.94) vs Cee Dee'z Nuts (145.38)
     if (hasRosters(2, 10) || mid == 6) {
       return {
-        tag: '🔥 Parar la Sangría',
-        subtitle: `${recordHeader} • Carlosso busca salir desesperadamente de 6 derrotas al hilo contra el Subcampeón Cee Dee’z Nuts afianzado en el Top 6`,
+        tag: '🔥 3er Triunfo al Hilo',
+        subtitle: `${recordHeader} • El Subcampeón Cee Dee’z Nuts (145.38) sacó su poderío ante Carlosso (119.94) para mantenerse sólido en el Top 5`,
         glowClass: 'glow-cyan'
       };
     }
@@ -606,11 +660,11 @@ export function renderMatchupsCardsGrid(matchups = [], teams = [], week = 4) {
   }).join('');
 }
 
-export function renderMatchups(matchups = [], teams = [], week = 9, isPreDraft = false, league = {}, weeklyMatchups = {}, selectedWeek = null) {
+export function renderMatchups(matchups = [], teams = [], week = 10, isPreDraft = false, league = {}, weeklyMatchups = {}, selectedWeek = null) {
   const playoffCut = league?.settings?.playoff_teams || 6;
 
-  // Determinar semana a mostrar por defecto: Semana 9 (próxima) o seleccionada
-  const activeWeek = selectedWeek || week || 9;
+  // Determinar semana a mostrar por defecto: Semana 10 (próxima) o seleccionada
+  const activeWeek = selectedWeek || week || 10;
   const activeMatchups = (weeklyMatchups[activeWeek] && weeklyMatchups[activeWeek].length > 0)
     ? weeklyMatchups[activeWeek]
     : matchups;
@@ -700,7 +754,10 @@ export function renderMatchups(matchups = [], teams = [], week = 9, isPreDraft =
           💥 Semana 8 <span class="m-pill-status">Final</span>
         </button>
         <button class="m-week-pill ${activeWeek === 9 ? 'active' : ''}" data-week="9">
-          🚀 Semana 9 <span class="m-pill-status upcoming">Próxima</span>
+          🚀 Semana 9 <span class="m-pill-status">Final</span>
+        </button>
+        <button class="m-week-pill ${activeWeek === 10 ? 'active' : ''}" data-week="10">
+          🏈 Semana 10 <span class="m-pill-status upcoming">Próxima</span>
         </button>
       </div>
     </div>
@@ -715,9 +772,9 @@ export function renderMatchups(matchups = [], teams = [], week = 9, isPreDraft =
   <div id="standings-capture-target" class="card mt-1 standings-capture-container">
     <div class="section-head">
       <div>
-        <div class="section-title">📊 Tabla de Posiciones Oficial (Semana 8 Concluida)</div>
+        <div class="section-title">📊 Tabla de Posiciones Oficial (Semana 9 Concluida)</div>
         <p style="color:var(--c-muted); font-size:.82rem; margin-top:.2rem;">
-          Récord general tras 8 semanas completadas, puntos a favor/contra y presupuesto de waivers ($100 FAAB).
+          Récord general tras 9 semanas completadas, puntos a favor/contra y presupuesto de waivers ($100 FAAB).
         </p>
       </div>
       <div style="display:flex; align-items:center; gap:.6rem; flex-wrap:wrap;">
@@ -775,11 +832,11 @@ export function attachMatchupsEvents(container, weeklyMatchups, teams) {
         `;
 
         // Generar imagen profesional directamente en canvas sin bugs de CSS
-        const dataUrl = await generateStandingsImage(teams, 8, 6);
+        const dataUrl = await generateStandingsImage(teams, 9, 6);
 
         // Crear enlace de descarga automática
         const link = document.createElement('a');
-        link.download = `TheGainsLeague_Posiciones_Semana8.png`;
+        link.download = `TheGainsLeague_Posiciones_Semana9.png`;
         link.href = dataUrl;
         link.click();
 
