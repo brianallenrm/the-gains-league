@@ -107,6 +107,17 @@ Cada vez que uno de los dos agentes trabaje en el proyecto o termine una tarea, 
 - **Archivos tocados**: `ESPNAPIService.swift` (ambas copias).
 - **Pendiente**: (1) orden de los jugadores en ESPN se ve raro (revisar `slotPositionName`/`parseRosterEntries` en `ESPNAPIService.swift`); (2) Yahoo: esperando aprobación del Client ID (1-2 semanas); páginas puente ya publicadas en the-gains-league.vercel.app; (3) soportar varias ligas ESPN sin pedir League ID.
 
+### [2026-11-17 14:55] — Antigravity
+- **Qué se hizo**:
+  1. Concluida la Semana 10 de la NFL y transición completa a la Semana 11.
+  2. **Bowers Rangers** (equipo de Brian) consolida su **Liderato Absoluto en Solitario (9-1)** y se lleva el premio **Mister Olympia ($300 MXN)** tras anotar 184.02 FPs contra versace4444 (145.12). Acumula $600 MXN en premios semanales y es el #1 en puntos a favor (1,561.38 FPs).
+  3. **Premios de la Semana 10**: Bowers Rangers gana Mr. Olympia ($300 MXN, 184.02 FPs). Osante cae al sótano con 45.82 FPs (tercer tropiezo consecutivo; sin mención de burpees). Bolsa total repartida asciende a $3,000 MXN.
+  4. Actualizado `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js` (historias y cartelera Semana 11, recap Semana 10, descarga en alta resolución con filename Semana 10).
+  5. Regenerados `LEAGUE_STATUS.md` y `league_snapshot.json` sincronizados con Sleeper.
+  6. Build verificado y desplegado a GitHub/Vercel en branch `main`.
+- **Archivos tocados**: `LEAGUE_STATUS.md`, `league_snapshot.json`, `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js`, `HANDOFF.md`.
+- **Estado de compilación**: `vite build` 100% exitoso.
+
 ### [2026-11-10 22:10] — Antigravity
 - **Qué se hizo**:
   1. Concluida la Semana 9 de la NFL y transición completa a la Semana 10.
