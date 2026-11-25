@@ -107,6 +107,17 @@ Cada vez que uno de los dos agentes trabaje en el proyecto o termine una tarea, 
 - **Archivos tocados**: `ESPNAPIService.swift` (ambas copias).
 - **Pendiente**: (1) orden de los jugadores en ESPN se ve raro (revisar `slotPositionName`/`parseRosterEntries` en `ESPNAPIService.swift`); (2) Yahoo: esperando aprobación del Client ID (1-2 semanas); páginas puente ya publicadas en the-gains-league.vercel.app; (3) soportar varias ligas ESPN sin pedir League ID.
 
+### [2026-11-24 21:55] — Antigravity
+- **Qué se hizo**:
+  1. Concluida la Semana 11 de la NFL y transición completa a la Semana 12.
+  2. **Bowers Rangers** (equipo de Brian) alcanza la histórica marca de **10 victorias (10-1)** tras derrotar con autoridad a MALIK BUSINESS (150.16 vs 90.74). Se mantiene como el **#1 absoluto en solitario** y líder anotador de la liga con **1,711.54 FPs**.
+  3. **Premios de la Semana 11**: Cee Dee’z Nuts gana su primer Mr. Olympia ($300 MXN con 176.86 FPs). Osante repite en el sótano con 65.70 FPs (su 4ta derrota al hilo; sin mención de burpees). Bolsa total repartida asciende a $3,300 MXN.
+  4. Actualizado `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js` (historias y cartelera Semana 12, recap Semana 11, descarga en alta resolución con filename Semana 11).
+  5. Regenerados `LEAGUE_STATUS.md` y `league_snapshot.json` sincronizados con Sleeper.
+  6. Build verificado y desplegado a GitHub/Vercel en branch `main`.
+- **Archivos tocados**: `LEAGUE_STATUS.md`, `league_snapshot.json`, `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js`, `HANDOFF.md`.
+- **Estado de compilación**: `vite build` 100% exitoso.
+
 ### [2026-11-17 14:55] — Antigravity
 - **Qué se hizo**:
   1. Concluida la Semana 10 de la NFL y transición completa a la Semana 11.
