@@ -13,54 +13,108 @@ function getMatchupFlavor(mid, tA, tB, week = 4) {
     (tA?.rosterId === r1 && tB?.rosterId === r2) || (tA?.rosterId === r2 && tB?.rosterId === r1);
 
   // ==========================================
-  // SEMANA 12 (CARTELERA ESTELAR)
+  // SEMANA 13 (CARTELERA ESTELAR)
   // ==========================================
-  if (week === 12) {
-    // Osante (2-9) vs DaniAlva08 (3-8)
-    if (hasRosters(4, 12) || mid == 1) {
+  if (week === 13) {
+    // MALIK BUSINESS (6-6) vs DaniAlva08 (4-8)
+    if (hasRosters(3, 12) || mid == 1) {
       return {
-        tag: '📉 Duelo por el Orgullo',
-        subtitle: `${recordHeader} • Osante busca cortar 4 derrotas seguidas y salir del sótano ante DaniAlva08 que defiende su honor en la parte baja`,
-        glowClass: 'glow-slate'
-      };
-    }
-    // MALIK BUSINESS (5-6) vs versace4444 (6-5)
-    if (hasRosters(3, 5) || mid == 2) {
-      return {
-        tag: '⚔️ Choque Directo por Playoff',
-        subtitle: `${recordHeader} • Partido crucial: versace4444 busca consolidarse en el Top 5 ante MALIK BUSINESS que se juega la vida por volver a zona de clasificación`,
+        tag: '⚔️ Presión Total por Playoffs',
+        subtitle: `${recordHeader} • MALIK BUSINESS (6-6) está en la frontera del Top 6 y necesita ganar sí o sí ante un peligroso DaniAlva08`,
         glowClass: 'glow-blue'
       };
     }
-    // Carlosso (2-9) vs carloverditraconis (3-8)
-    if (hasRosters(2, 6) || mid == 3) {
+    // Carlosso (3-9) vs Osante (2-10)
+    if (hasRosters(2, 4) || mid == 2) {
       return {
-        tag: '🔥 Batalla Divisional',
-        subtitle: `${recordHeader} • carloverditraconis llega con el ánimo en alto tras ganar en Semana 11, mientras Carlosso intenta romper una racha de 9 tropiezos`,
+        tag: '📉 Duelo por Evitar el Sótano',
+        subtitle: `${recordHeader} • Carlosso acaba de romper su mala racha y busca hundir aún más a un Osante que suma 3 semanas al hilo en el sótano`,
+        glowClass: 'glow-slate'
+      };
+    }
+    // versace4444 (6-6) vs Cee Dee'z Nuts (7-5)
+    if (hasRosters(5, 10) || mid == 3) {
+      return {
+        tag: '🔥 Choque de Alto Voltaje',
+        subtitle: `${recordHeader} • versace4444 defiende el 6to y último boleto a playoffs frente al encendido bicampeón semanal Cee Dee’z Nuts (7-5)`,
         glowClass: 'glow-cyan'
       };
     }
-    // Bowers Rangers (10-1) vs Cee Dee'z Nuts (6-5)
-    if (hasRosters(1, 10) || mid == 4) {
+    // carloverditraconis (3-9) vs Emi69Hb (9-3)
+    if (hasRosters(6, 11) || mid == 4) {
       return {
-        tag: '🚀 Duelo Estelar de Ganadores',
-        subtitle: `${recordHeader} • El Súper Líder Bowers Rangers (10-1) expone su racha de 4 victorias ante el recién coronado Mr. Olympia Cee Dee’z Nuts`,
-        glowClass: 'glow-gold'
-      };
-    }
-    // Danbengoa (7-4) vs Emi69Hb (8-3)
-    if (hasRosters(7, 11) || mid == 5) {
-      return {
-        tag: '⚡ Choque en las Alturas (#4 vs #3)',
-        subtitle: `${recordHeader} • Danbengoa enrachado con 4 triunfos al hilo reta al poderoso Emi69Hb en una batalla directa por la siembra de playoffs`,
+        tag: '⚡ Asegurando el Podio',
+        subtitle: `${recordHeader} • Emi69Hb (9-3) busca amarrar su lugar en la parte alta de la siembra ante un carloverditraconis que juega por el honor`,
         glowClass: 'glow-emerald'
       };
     }
-    // DonaldTrumpGoat (5-6) vs SanzFC (9-2)
+    // Bowers Rangers (10-2) vs SanzFC (10-2)
+    if (hasRosters(1, 9) || mid == 5) {
+      return {
+        tag: '👑 ¡FINAL ADELANTADA POR EL #1!',
+        subtitle: `${recordHeader} • El partido del año: ambos empatados 10-2 disputan el trono absoluto. Bowers Rangers (líder en puntos) vs SanzFC (10 victorias seguidas)`,
+        glowClass: 'glow-gold'
+      };
+    }
+    // Danbengoa (7-5) vs DonaldTrumpGoat (5-7)
+    if (hasRosters(7, 8) || mid == 6) {
+      return {
+        tag: '🛡️ Vida o Muerte para el Campeón',
+        subtitle: `${recordHeader} • El Campeón DonaldTrumpGoat (5-7) se juega sus últimas cartas de postemporada ante un Danbengoa (7-5) que quiere sellar su pase`,
+        glowClass: 'glow-purple'
+      };
+    }
+  }
+
+  // ==========================================
+  // SEMANA 12 (RECAP HISTÓRICO)
+  // ==========================================
+  if (week === 12) {
+    // Osante (45.66) vs DaniAlva08 (120.30)
+    if (hasRosters(4, 12) || mid == 1) {
+      return {
+        tag: '📉 Tricampeón del Sótano',
+        subtitle: `${recordHeader} • DaniAlva08 (120.30) arrolló a Osante (45.66), quien sumó su tercera semana consecutiva como el puntaje más bajo`,
+        glowClass: 'glow-slate'
+      };
+    }
+    // MALIK BUSINESS (141.30) vs versace4444 (122.44)
+    if (hasRosters(3, 5) || mid == 2) {
+      return {
+        tag: '⚔️ Golpe de Playoff',
+        subtitle: `${recordHeader} • MALIK BUSINESS (141.30) venció a versace4444 (122.44) en un duelo directo para empatar la marca de 6-6 en la frontera del Top 6`,
+        glowClass: 'glow-blue'
+      };
+    }
+    // Carlosso (93.36) vs carloverditraconis (84.64)
+    if (hasRosters(2, 6) || mid == 3) {
+      return {
+        tag: '🔥 ¡Se Rompió la Maldición!',
+        subtitle: `${recordHeader} • Tras 9 derrotas consecutivas, Carlosso (93.36) volvió a saborear la victoria superando a carloverditraconis (84.64)`,
+        glowClass: 'glow-cyan'
+      };
+    }
+    // Bowers Rangers (181.50) vs Cee Dee'z Nuts (181.52)
+    if (hasRosters(1, 10) || mid == 4) {
+      return {
+        tag: '🤯 ¡FINAL HISTÓRICO POR 0.02 PTS!',
+        subtitle: `${recordHeader} • En el cierre más dramático de la historia, Cee Dee’z Nuts (181.52) venció a Bowers Rangers (181.50) por 0.02 pts y repitió como Mr. Olympia`,
+        glowClass: 'glow-gold'
+      };
+    }
+    // Danbengoa (104.54) vs Emi69Hb (146.04)
+    if (hasRosters(7, 11) || mid == 5) {
+      return {
+        tag: '⚡ Freno en Seco',
+        subtitle: `${recordHeader} • Emi69Hb (146.04) cortó la racha de 4 victorias de Danbengoa (104.54) para afianzarse en el 3er puesto (9-3)`,
+        glowClass: 'glow-emerald'
+      };
+    }
+    // DonaldTrumpGoat (112.74) vs SanzFC (135.72)
     if (hasRosters(8, 9) || mid == 6) {
       return {
-        tag: '💣 Reto Monumental',
-        subtitle: `${recordHeader} • El Campeón DonaldTrumpGoat necesita una victoria urgente frente a la aplanadora de SanzFC, enrachado con 9 victorias consecutivas`,
+        tag: '💣 ¡10 Victorias al Hilo!',
+        subtitle: `${recordHeader} • SanzFC (135.72) despachó al Campeón DonaldTrumpGoat (112.74), empató la cima (10-2) y alcanzó la decena de triunfos consecutivos`,
         glowClass: 'glow-purple'
       };
     }
@@ -822,11 +876,11 @@ export function renderMatchupsCardsGrid(matchups = [], teams = [], week = 4) {
   }).join('');
 }
 
-export function renderMatchups(matchups = [], teams = [], week = 12, isPreDraft = false, league = {}, weeklyMatchups = {}, selectedWeek = null) {
+export function renderMatchups(matchups = [], teams = [], week = 13, isPreDraft = false, league = {}, weeklyMatchups = {}, selectedWeek = null) {
   const playoffCut = league?.settings?.playoff_teams || 6;
 
-  // Determinar semana a mostrar por defecto: Semana 12 (próxima) o seleccionada
-  const activeWeek = selectedWeek || week || 12;
+  // Determinar semana a mostrar por defecto: Semana 13 (próxima) o seleccionada
+  const activeWeek = selectedWeek || week || 13;
   const activeMatchups = (weeklyMatchups[activeWeek] && weeklyMatchups[activeWeek].length > 0)
     ? weeklyMatchups[activeWeek]
     : matchups;
@@ -925,7 +979,10 @@ export function renderMatchups(matchups = [], teams = [], week = 12, isPreDraft 
           🚀 Semana 11 <span class="m-pill-status">Final</span>
         </button>
         <button class="m-week-pill ${activeWeek === 12 ? 'active' : ''}" data-week="12">
-          🏈 Semana 12 <span class="m-pill-status upcoming">Próxima</span>
+          🤯 Semana 12 <span class="m-pill-status">Final</span>
+        </button>
+        <button class="m-week-pill ${activeWeek === 13 ? 'active' : ''}" data-week="13">
+          🏈 Semana 13 <span class="m-pill-status upcoming">Próxima</span>
         </button>
       </div>
     </div>
@@ -940,9 +997,9 @@ export function renderMatchups(matchups = [], teams = [], week = 12, isPreDraft 
   <div id="standings-capture-target" class="card mt-1 standings-capture-container">
     <div class="section-head">
       <div>
-        <div class="section-title">📊 Tabla de Posiciones Oficial (Semana 11 Concluida)</div>
+        <div class="section-title">📊 Tabla de Posiciones Oficial (Semana 12 Concluida)</div>
         <p style="color:var(--c-muted); font-size:.82rem; margin-top:.2rem;">
-          Récord general tras 11 semanas completadas, puntos a favor/contra y presupuesto de waivers ($100 FAAB).
+          Récord general tras 12 semanas completadas, puntos a favor/contra y presupuesto de waivers ($100 FAAB).
         </p>
       </div>
       <div style="display:flex; align-items:center; gap:.6rem; flex-wrap:wrap;">
@@ -1000,11 +1057,11 @@ export function attachMatchupsEvents(container, weeklyMatchups, teams) {
         `;
 
         // Generar imagen profesional directamente en canvas sin bugs de CSS
-        const dataUrl = await generateStandingsImage(teams, 11, 6);
+        const dataUrl = await generateStandingsImage(teams, 12, 6);
 
         // Crear enlace de descarga automática
         const link = document.createElement('a');
-        link.download = `TheGainsLeague_Posiciones_Semana11.png`;
+        link.download = `TheGainsLeague_Posiciones_Semana12.png`;
         link.href = dataUrl;
         link.click();
 

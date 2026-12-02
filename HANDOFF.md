@@ -107,6 +107,17 @@ Cada vez que uno de los dos agentes trabaje en el proyecto o termine una tarea, 
 - **Archivos tocados**: `ESPNAPIService.swift` (ambas copias).
 - **Pendiente**: (1) orden de los jugadores en ESPN se ve raro (revisar `slotPositionName`/`parseRosterEntries` en `ESPNAPIService.swift`); (2) Yahoo: esperando aprobación del Client ID (1-2 semanas); páginas puente ya publicadas en the-gains-league.vercel.app; (3) soportar varias ligas ESPN sin pedir League ID.
 
+### [2026-12-01 23:15] — Antigravity
+- **Qué se hizo**:
+  1. Concluida la Semana 12 de la NFL y transición completa a la Semana 13.
+  2. **Final Histórico de Semana 12**: Cee Dee’z Nuts venció a Bowers Rangers por apenas **0.02 puntos** (`181.52` vs `181.50`), llevándose el partido y el premio **Mister Olympia ($300 MXN)** por segunda semana consecutiva ($600 MXN acumulados). **Bowers Rangers** (10-2) conserva el **#1 general** por ventaja de puntos a favor (**1,893.04 FPs**) empatado en récord con SanzFC (10-2, racha de 10W), con quien se enfrenta en la Semana 13 por el liderato absoluto.
+  3. **Premios de la Semana 12**: Cee Dee’z Nuts gana Mr. Olympia ($300 MXN, 181.52 FPs). Osante repite por 3ra semana consecutiva en el sótano con 45.66 FPs (sin mención de burpees). Bolsa total repartida asciende a $3,600 MXN.
+  4. Actualizado `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js` (historias y cartelera Semana 13, recap Semana 12, descarga en alta resolución con filename Semana 12).
+  5. Regenerados `LEAGUE_STATUS.md` y `league_snapshot.json` sincronizados con Sleeper.
+  6. Build verificado y desplegado a GitHub/Vercel en branch `main`.
+- **Archivos tocados**: `LEAGUE_STATUS.md`, `league_snapshot.json`, `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js`, `HANDOFF.md`.
+- **Estado de compilación**: `vite build` 100% exitoso.
+
 ### [2026-11-24 21:55] — Antigravity
 - **Qué se hizo**:
   1. Concluida la Semana 11 de la NFL y transición completa a la Semana 12.

@@ -7,7 +7,7 @@ export function renderHero(league, teams = [], users = []) {
     ? (joinedUsers >= total
         ? `¡Liga completa (${total}/${total})! • ¡Listos para el Draft! 🏈🔥`
         : `Buscando integrante ${joinedUsers + 1} de ${total} • ¡Inscripciones abiertas!`)
-    : `Temporada 2026 en progreso • Semana 11 Concluida • Rumbo a Semana 12 🏈🔥`;
+    : `Temporada 2026 en progreso • Semana 12 Concluida • Rumbo a Semana 13 🏈🔥`;
 
   return `
   <section class="hero">
