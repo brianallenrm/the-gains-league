@@ -107,6 +107,17 @@ Cada vez que uno de los dos agentes trabaje en el proyecto o termine una tarea, 
 - **Archivos tocados**: `ESPNAPIService.swift` (ambas copias).
 - **Pendiente**: (1) orden de los jugadores en ESPN se ve raro (revisar `slotPositionName`/`parseRosterEntries` en `ESPNAPIService.swift`); (2) Yahoo: esperando aprobación del Client ID (1-2 semanas); páginas puente ya publicadas en the-gains-league.vercel.app; (3) soportar varias ligas ESPN sin pedir League ID.
 
+### [2026-12-08 22:55] — Antigravity
+- **Qué se hizo**:
+  1. Concluida la Semana 13 de la NFL y transición completa a la **Semana 14 (Cierre de Temporada Regular)**.
+  2. **Final Adelantada Semana 13**: SanzFC (159.26) venció a Bowers Rangers (113.12), tomando el #1 en solitario (11-2) con una racha de 11 victorias consecutivas. **Bowers Rangers** (10-3) se mantiene #2 y se convierte en el **primer equipo en superar los 2,000 puntos** (`2,006.16 FPs`).
+  3. **Premios de la Semana 13**: carloverditraconis da la sorpresa y gana su primer Mr. Olympia ($300 MXN con 161.28 FPs). DaniAlva08 cae al sótano con 58.80 FPs (sin mención de burpees). Bolsa total repartida asciende a $3,900 MXN (solo resta el último premio semanal de $300 en Semana 14).
+  4. Actualizado `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js` (historias y cartelera de cierre Semana 14, recap Semana 13, descarga en alta resolución con filename Semana 13).
+  5. Regenerados `LEAGUE_STATUS.md` y `league_snapshot.json` sincronizados con Sleeper.
+  6. Build verificado y desplegado a GitHub/Vercel en branch `main`.
+- **Archivos tocados**: `LEAGUE_STATUS.md`, `league_snapshot.json`, `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js`, `HANDOFF.md`.
+- **Estado de compilación**: `vite build` 100% exitoso.
+
 ### [2026-12-01 23:15] — Antigravity
 - **Qué se hizo**:
   1. Concluida la Semana 12 de la NFL y transición completa a la Semana 13.

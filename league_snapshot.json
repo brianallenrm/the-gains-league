@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-02T05:12:55.902Z",
+  "updatedAt": "2026-12-09T04:52:38.529Z",
   "leagueInfo": {
     "leagueId": "1393074729073520640",
     "name": "The Gains League ",
     "season": "2026",
     "totalTeams": 12,
-    "currentWeek": 13,
-    "completedWeek": 12
+    "currentWeek": 14,
+    "completedWeek": 13
   },
   "standings": [
     {
       "rank": 1,
+      "rosterId": 9,
+      "teamName": "SanzFC",
+      "displayName": "SanzFC",
+      "wins": 11,
+      "losses": 2,
+      "fpts": 1988.48,
+      "fptsAgainst": 1489.42,
+      "faabRemaining": 95,
+      "streak": "11W"
+    },
+    {
+      "rank": 2,
       "rosterId": 1,
       "teamName": "Bowers Rangers",
       "displayName": "brianallenrm",
       "wins": 10,
-      "losses": 2,
-      "fpts": 1893.04,
-      "fptsAgainst": 1584.12,
+      "losses": 3,
+      "fpts": 2006.16,
+      "fptsAgainst": 1743.38,
       "faabRemaining": 47,
-      "streak": "1L"
-    },
-    {
-      "rank": 2,
-      "rosterId": 9,
-      "teamName": "SanzFC",
-      "displayName": "SanzFC",
-      "wins": 10,
-      "losses": 2,
-      "fpts": 1829.22,
-      "fptsAgainst": 1376.3,
-      "faabRemaining": 95,
-      "streak": "10W"
+      "streak": "2L"
     },
     {
       "rank": 3,
@@ -39,11 +39,11 @@
       "teamName": "Emi69Hb",
       "displayName": "Emi69Hb",
       "wins": 9,
-      "losses": 3,
-      "fpts": 1714.36,
-      "fptsAgainst": 1430.3,
+      "losses": 4,
+      "fpts": 1818.44,
+      "fptsAgainst": 1591.58,
       "faabRemaining": 64,
-      "streak": "1W"
+      "streak": "1L"
     },
     {
       "rank": 4,
@@ -51,82 +51,82 @@
       "teamName": "Cee Dee’z Nuts",
       "displayName": "channels98",
       "wins": 7,
-      "losses": 5,
-      "fpts": 1705.86,
-      "fptsAgainst": 1601.48,
+      "losses": 6,
+      "fpts": 1818.02,
+      "fptsAgainst": 1718.8,
       "faabRemaining": 85,
-      "streak": "2W"
+      "streak": "1L"
     },
     {
       "rank": 5,
+      "rosterId": 5,
+      "teamName": "versace4444",
+      "displayName": "versace4444",
+      "wins": 7,
+      "losses": 6,
+      "fpts": 1764.32,
+      "fptsAgainst": 1700.64,
+      "faabRemaining": 100,
+      "streak": "1W"
+    },
+    {
+      "rank": 6,
+      "rosterId": 3,
+      "teamName": "MALIK BUSINESS",
+      "displayName": "elchebu",
+      "wins": 7,
+      "losses": 6,
+      "fpts": 1645.66,
+      "fptsAgainst": 1678.9,
+      "faabRemaining": 10,
+      "streak": "2W"
+    },
+    {
+      "rank": 7,
       "rosterId": 7,
       "teamName": "Danbengoa",
       "displayName": "Danbengoa",
       "wins": 7,
-      "losses": 5,
-      "fpts": 1474.38,
-      "fptsAgainst": 1455.94,
+      "losses": 6,
+      "fpts": 1584,
+      "fptsAgainst": 1578.38,
       "faabRemaining": 85,
-      "streak": "1L"
-    },
-    {
-      "rank": 6,
-      "rosterId": 5,
-      "teamName": "versace4444",
-      "displayName": "versace4444",
-      "wins": 6,
-      "losses": 6,
-      "fpts": 1647,
-      "fptsAgainst": 1588.48,
-      "faabRemaining": 100,
-      "streak": "1L"
-    },
-    {
-      "rank": 7,
-      "rosterId": 3,
-      "teamName": "MALIK BUSINESS",
-      "displayName": "elchebu",
-      "wins": 6,
-      "losses": 6,
-      "fpts": 1533.9,
-      "fptsAgainst": 1620.1,
-      "faabRemaining": 10,
-      "streak": "1W"
+      "streak": "2L"
     },
     {
       "rank": 8,
       "rosterId": 8,
       "teamName": "DonaldTrumpGoat",
       "displayName": "DonaldTrumpGoat",
-      "wins": 5,
+      "wins": 6,
       "losses": 7,
-      "fpts": 1507.34,
-      "fptsAgainst": 1612.16,
+      "fpts": 1629.78,
+      "fptsAgainst": 1721.78,
       "faabRemaining": 14,
-      "streak": "2L"
+      "streak": "1W"
     },
     {
       "rank": 9,
-      "rosterId": 12,
-      "teamName": "DaniAlva08",
-      "displayName": "DaniAlva08",
+      "rosterId": 6,
+      "teamName": "carloverditraconis",
+      "displayName": "carloverditraconis",
       "wins": 4,
-      "losses": 8,
-      "fpts": 1355.66,
-      "fptsAgainst": 1536.72,
-      "faabRemaining": 100,
+      "losses": 9,
+      "fpts": 1575.92,
+      "fptsAgainst": 1637.14,
+      "faabRemaining": 80,
       "streak": "1W"
     },
     {
       "rank": 10,
-      "rosterId": 6,
-      "teamName": "carloverditraconis",
-      "displayName": "carloverditraconis",
-      "wins": 3,
+      "rosterId": 12,
+      "teamName": "DaniAlva08",
+      "displayName": "DaniAlva08",
+      "wins": 4,
       "losses": 9,
-      "fpts": 1414.64,
-      "fptsAgainst": 1533.06,
-      "faabRemaining": 80,
+      "fpts": 1414.46,
+      "fptsAgainst": 1648.48,
+      "faabRemaining": 100,
       "streak": "1L"
     },
     {
@@ -134,12 +134,12 @@
       "rosterId": 2,
       "teamName": "Carlosso",
       "displayName": "Carlosso",
-      "wins": 3,
+      "wins": 4,
       "losses": 9,
-      "fpts": 1238.1,
-      "fptsAgainst": 1530.24,
+      "fpts": 1361.7,
+      "fptsAgainst": 1613.16,
       "faabRemaining": 100,
-      "streak": "1W"
+      "streak": "2W"
     },
     {
       "rank": 12,
@@ -147,66 +147,31 @@
       "teamName": "Osante",
       "displayName": "Osante",
       "wins": 2,
-      "losses": 10,
-      "fpts": 1218.06,
-      "fptsAgainst": 1662.66,
+      "losses": 11,
+      "fpts": 1300.98,
+      "fptsAgainst": 1786.26,
       "faabRemaining": 100,
-      "streak": "5L"
+      "streak": "6L"
     }
   ],
   "myTeam": {
-    "rank": 1,
+    "rank": 2,
     "rosterId": 1,
     "teamName": "Bowers Rangers",
     "displayName": "brianallenrm",
     "wins": 10,
-    "losses": 2,
+    "losses": 3,
     "ties": 0,
-    "fpts": 1893.04,
-    "fptsAgainst": 1584.12,
+    "fpts": 2006.16,
+    "fptsAgainst": 1743.38,
     "faabRemaining": 47,
-    "streak": "1L",
+    "streak": "2L",
     "starters": [
       {
-        "id": "11566",
-        "name": "Jayden Daniels",
+        "id": "3163",
+        "name": "Jared Goff",
         "pos": "QB",
-        "nflTeam": "WAS",
-        "isStarter": true
-      },
-      {
-        "id": "7588",
-        "name": "Javonte Williams",
-        "pos": "RB",
-        "nflTeam": "DAL",
-        "isStarter": true
-      },
-      {
-        "id": "6790",
-        "name": "D'Andre Swift",
-        "pos": "RB",
-        "nflTeam": "CHI",
-        "isStarter": true
-      },
-      {
-        "id": "7564",
-        "name": "Ja'Marr Chase",
-        "pos": "WR",
-        "nflTeam": "CIN",
-        "isStarter": true
-      },
-      {
-        "id": "8144",
-        "name": "Chris Olave",
-        "pos": "WR",
-        "nflTeam": "NO",
-        "isStarter": true
-      },
-      {
-        "id": "9482",
-        "name": "Michael Mayer",
-        "pos": "TE",
-        "nflTeam": "LV",
+        "nflTeam": "DET",
         "isStarter": true
       },
       {
@@ -217,10 +182,45 @@
         "isStarter": true
       },
       {
-        "id": "13337",
-        "name": "Emmett Johnson",
+        "id": "9753",
+        "name": "Zach Charbonnet",
         "pos": "RB",
+        "nflTeam": "SEA",
+        "isStarter": true
+      },
+      {
+        "id": "8144",
+        "name": "Chris Olave",
+        "pos": "WR",
+        "nflTeam": "NO",
+        "isStarter": true
+      },
+      {
+        "id": "10229",
+        "name": "Rashee Rice",
+        "pos": "WR",
         "nflTeam": "KC",
+        "isStarter": true
+      },
+      {
+        "id": "7553",
+        "name": "Kyle Pitts Sr.",
+        "pos": "TE",
+        "nflTeam": "ATL",
+        "isStarter": true
+      },
+      {
+        "id": "7588",
+        "name": "Javonte Williams",
+        "pos": "RB",
+        "nflTeam": "DAL",
+        "isStarter": true
+      },
+      {
+        "id": "7564",
+        "name": "Ja'Marr Chase",
+        "pos": "WR",
+        "nflTeam": "CIN",
         "isStarter": true
       },
       {
@@ -231,19 +231,19 @@
         "isStarter": true
       },
       {
-        "id": "JAX",
-        "name": "Jacksonville Jaguars",
+        "id": "SF",
+        "name": "San Francisco 49ers",
         "pos": "DEF",
-        "nflTeam": "JAX",
+        "nflTeam": "SF",
         "isStarter": true
       }
     ],
     "bench": [
       {
-        "id": "10229",
-        "name": "Rashee Rice",
-        "pos": "WR",
-        "nflTeam": "KC",
+        "id": "11566",
+        "name": "Jayden Daniels",
+        "pos": "QB",
+        "nflTeam": "WAS",
         "isStarter": false
       },
       {
@@ -261,10 +261,10 @@
         "isStarter": false
       },
       {
-        "id": "3163",
-        "name": "Jared Goff",
-        "pos": "QB",
-        "nflTeam": "DET",
+        "id": "6790",
+        "name": "D'Andre Swift",
+        "pos": "RB",
+        "nflTeam": "CHI",
         "isStarter": false
       },
       {
@@ -277,163 +277,40 @@
     ],
     "totalPlayers": 15,
     "nextMatchup": {
-      "matchupId": "5",
+      "matchupId": "6",
       "teamA": {
         "rosterId": 1,
         "teamName": "Bowers Rangers",
         "displayName": "brianallenrm",
-        "record": "10-2"
+        "record": "10-3"
       },
       "teamB": {
-        "rosterId": 9,
-        "teamName": "SanzFC",
-        "displayName": "SanzFC",
-        "record": "10-2"
+        "rosterId": 7,
+        "teamName": "Danbengoa",
+        "displayName": "Danbengoa",
+        "record": "7-6"
       }
     }
   },
   "allTeams": [
     {
       "rank": 1,
-      "rosterId": 1,
-      "teamName": "Bowers Rangers",
-      "displayName": "brianallenrm",
-      "wins": 10,
-      "losses": 2,
-      "ties": 0,
-      "fpts": 1893.04,
-      "fptsAgainst": 1584.12,
-      "faabRemaining": 47,
-      "streak": "1L",
-      "starters": [
-        {
-          "id": "11566",
-          "name": "Jayden Daniels",
-          "pos": "QB",
-          "nflTeam": "WAS",
-          "isStarter": true
-        },
-        {
-          "id": "7588",
-          "name": "Javonte Williams",
-          "pos": "RB",
-          "nflTeam": "DAL",
-          "isStarter": true
-        },
-        {
-          "id": "6790",
-          "name": "D'Andre Swift",
-          "pos": "RB",
-          "nflTeam": "CHI",
-          "isStarter": true
-        },
-        {
-          "id": "7564",
-          "name": "Ja'Marr Chase",
-          "pos": "WR",
-          "nflTeam": "CIN",
-          "isStarter": true
-        },
-        {
-          "id": "8144",
-          "name": "Chris Olave",
-          "pos": "WR",
-          "nflTeam": "NO",
-          "isStarter": true
-        },
-        {
-          "id": "9482",
-          "name": "Michael Mayer",
-          "pos": "TE",
-          "nflTeam": "LV",
-          "isStarter": true
-        },
-        {
-          "id": "10219",
-          "name": "Chris Rodriguez Jr.",
-          "pos": "RB",
-          "nflTeam": "JAX",
-          "isStarter": true
-        },
-        {
-          "id": "13337",
-          "name": "Emmett Johnson",
-          "pos": "RB",
-          "nflTeam": "KC",
-          "isStarter": true
-        },
-        {
-          "id": "11786",
-          "name": "Cam Little",
-          "pos": "K",
-          "nflTeam": "JAX",
-          "isStarter": true
-        },
-        {
-          "id": "JAX",
-          "name": "Jacksonville Jaguars",
-          "pos": "DEF",
-          "nflTeam": "JAX",
-          "isStarter": true
-        }
-      ],
-      "bench": [
-        {
-          "id": "10229",
-          "name": "Rashee Rice",
-          "pos": "WR",
-          "nflTeam": "KC",
-          "isStarter": false
-        },
-        {
-          "id": "11604",
-          "name": "Brock Bowers",
-          "pos": "TE",
-          "nflTeam": "LV",
-          "isStarter": false
-        },
-        {
-          "id": "12534",
-          "name": "Kyle Monangai",
-          "pos": "RB",
-          "nflTeam": "CHI",
-          "isStarter": false
-        },
-        {
-          "id": "3163",
-          "name": "Jared Goff",
-          "pos": "QB",
-          "nflTeam": "DET",
-          "isStarter": false
-        },
-        {
-          "id": "9487",
-          "name": "Parker Washington",
-          "pos": "WR",
-          "nflTeam": "JAX",
-          "isStarter": false
-        }
-      ],
-      "totalPlayers": 15
-    },
-    {
-      "rank": 2,
       "rosterId": 9,
       "teamName": "SanzFC",
       "displayName": "SanzFC",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0,
-      "fpts": 1829.22,
-      "fptsAgainst": 1376.3,
+      "fpts": 1988.48,
+      "fptsAgainst": 1489.42,
       "faabRemaining": 95,
-      "streak": "10W",
+      "streak": "11W",
       "starters": [
         {
-          "id": "1373",
-          "name": "Geno Smith",
+          "id": "8183",
+          "name": "Brock Purdy",
           "pos": "QB",
-          "nflTeam": "NYJ",
+          "nflTeam": "SF",
           "isStarter": true
         },
         {
@@ -444,10 +321,10 @@
           "isStarter": true
         },
         {
-          "id": "7567",
-          "name": "Kenny Gainwell",
+          "id": "8151",
+          "name": "Kenneth Walker III",
           "pos": "RB",
-          "nflTeam": "TB",
+          "nflTeam": "KC",
           "isStarter": true
         },
         {
@@ -509,6 +386,13 @@
           "isStarter": false
         },
         {
+          "id": "1373",
+          "name": "Geno Smith",
+          "pos": "QB",
+          "nflTeam": "NYJ",
+          "isStarter": false
+        },
+        {
           "id": "5045",
           "name": "Courtland Sutton",
           "pos": "WR",
@@ -530,21 +414,137 @@
           "isStarter": false
         },
         {
-          "id": "8151",
-          "name": "Kenneth Walker III",
+          "id": "7567",
+          "name": "Kenny Gainwell",
           "pos": "RB",
-          "nflTeam": "KC",
-          "isStarter": false
-        },
-        {
-          "id": "8183",
-          "name": "Brock Purdy",
-          "pos": "QB",
-          "nflTeam": "SF",
+          "nflTeam": "TB",
           "isStarter": false
         }
       ],
       "totalPlayers": 16
+    },
+    {
+      "rank": 2,
+      "rosterId": 1,
+      "teamName": "Bowers Rangers",
+      "displayName": "brianallenrm",
+      "wins": 10,
+      "losses": 3,
+      "ties": 0,
+      "fpts": 2006.16,
+      "fptsAgainst": 1743.38,
+      "faabRemaining": 47,
+      "streak": "2L",
+      "starters": [
+        {
+          "id": "3163",
+          "name": "Jared Goff",
+          "pos": "QB",
+          "nflTeam": "DET",
+          "isStarter": true
+        },
+        {
+          "id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "pos": "RB",
+          "nflTeam": "JAX",
+          "isStarter": true
+        },
+        {
+          "id": "9753",
+          "name": "Zach Charbonnet",
+          "pos": "RB",
+          "nflTeam": "SEA",
+          "isStarter": true
+        },
+        {
+          "id": "8144",
+          "name": "Chris Olave",
+          "pos": "WR",
+          "nflTeam": "NO",
+          "isStarter": true
+        },
+        {
+          "id": "10229",
+          "name": "Rashee Rice",
+          "pos": "WR",
+          "nflTeam": "KC",
+          "isStarter": true
+        },
+        {
+          "id": "7553",
+          "name": "Kyle Pitts Sr.",
+          "pos": "TE",
+          "nflTeam": "ATL",
+          "isStarter": true
+        },
+        {
+          "id": "7588",
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "nflTeam": "DAL",
+          "isStarter": true
+        },
+        {
+          "id": "7564",
+          "name": "Ja'Marr Chase",
+          "pos": "WR",
+          "nflTeam": "CIN",
+          "isStarter": true
+        },
+        {
+          "id": "11786",
+          "name": "Cam Little",
+          "pos": "K",
+          "nflTeam": "JAX",
+          "isStarter": true
+        },
+        {
+          "id": "SF",
+          "name": "San Francisco 49ers",
+          "pos": "DEF",
+          "nflTeam": "SF",
+          "isStarter": true
+        }
+      ],
+      "bench": [
+        {
+          "id": "11566",
+          "name": "Jayden Daniels",
+          "pos": "QB",
+          "nflTeam": "WAS",
+          "isStarter": false
+        },
+        {
+          "id": "11604",
+          "name": "Brock Bowers",
+          "pos": "TE",
+          "nflTeam": "LV",
+          "isStarter": false
+        },
+        {
+          "id": "12534",
+          "name": "Kyle Monangai",
+          "pos": "RB",
+          "nflTeam": "CHI",
+          "isStarter": false
+        },
+        {
+          "id": "6790",
+          "name": "D'Andre Swift",
+          "pos": "RB",
+          "nflTeam": "CHI",
+          "isStarter": false
+        },
+        {
+          "id": "9487",
+          "name": "Parker Washington",
+          "pos": "WR",
+          "nflTeam": "JAX",
+          "isStarter": false
+        }
+      ],
+      "totalPlayers": 15
     },
     {
       "rank": 3,
@@ -552,12 +552,12 @@
       "teamName": "Emi69Hb",
       "displayName": "Emi69Hb",
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
-      "fpts": 1714.36,
-      "fptsAgainst": 1430.3,
+      "fpts": 1818.44,
+      "fptsAgainst": 1591.58,
       "faabRemaining": 64,
-      "streak": "1W",
+      "streak": "1L",
       "starters": [
         {
           "id": "4984",
@@ -567,10 +567,10 @@
           "isStarter": true
         },
         {
-          "id": "12481",
-          "name": "Cam Skattebo",
+          "id": "8228",
+          "name": "Jaylen Warren",
           "pos": "RB",
-          "nflTeam": "NYG",
+          "nflTeam": "PIT",
           "isStarter": true
         },
         {
@@ -581,17 +581,17 @@
           "isStarter": true
         },
         {
-          "id": "5947",
-          "name": "Jakobi Meyers",
+          "id": "13274",
+          "name": "Germie Bernard",
           "pos": "WR",
-          "nflTeam": "JAX",
+          "nflTeam": "PIT",
           "isStarter": true
         },
         {
-          "id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "id": "5846",
+          "name": "DK Metcalf",
           "pos": "WR",
-          "nflTeam": "SF",
+          "nflTeam": "PIT",
           "isStarter": true
         },
         {
@@ -609,10 +609,10 @@
           "isStarter": true
         },
         {
-          "id": "9997",
-          "name": "Zay Flowers",
+          "id": "5947",
+          "name": "Jakobi Meyers",
           "pos": "WR",
-          "nflTeam": "BAL",
+          "nflTeam": "JAX",
           "isStarter": true
         },
         {
@@ -623,26 +623,26 @@
           "isStarter": true
         },
         {
-          "id": "DAL",
-          "name": "Dallas Cowboys",
+          "id": "PHI",
+          "name": "Philadelphia Eagles",
           "pos": "DEF",
-          "nflTeam": "DAL",
+          "nflTeam": "PHI",
           "isStarter": true
         }
       ],
       "bench": [
         {
+          "id": "12481",
+          "name": "Cam Skattebo",
+          "pos": "RB",
+          "nflTeam": "NYG",
+          "isStarter": false
+        },
+        {
           "id": "12490",
           "name": "Bhayshul Tuten",
           "pos": "RB",
           "nflTeam": "JAX",
-          "isStarter": false
-        },
-        {
-          "id": "13274",
-          "name": "Germie Bernard",
-          "pos": "WR",
-          "nflTeam": "PIT",
           "isStarter": false
         },
         {
@@ -653,17 +653,17 @@
           "isStarter": false
         },
         {
-          "id": "5846",
-          "name": "DK Metcalf",
+          "id": "5872",
+          "name": "Deebo Samuel Sr.",
           "pos": "WR",
-          "nflTeam": "PIT",
+          "nflTeam": "SF",
           "isStarter": false
         },
         {
-          "id": "8228",
-          "name": "Jaylen Warren",
-          "pos": "RB",
-          "nflTeam": "PIT",
+          "id": "9997",
+          "name": "Zay Flowers",
+          "pos": "WR",
+          "nflTeam": "BAL",
           "isStarter": false
         }
       ],
@@ -675,12 +675,12 @@
       "teamName": "Cee Dee’z Nuts",
       "displayName": "channels98",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "fpts": 1705.86,
-      "fptsAgainst": 1601.48,
+      "fpts": 1818.02,
+      "fptsAgainst": 1718.8,
       "faabRemaining": 85,
-      "streak": "2W",
+      "streak": "1L",
       "starters": [
         {
           "id": "7523",
@@ -794,146 +794,16 @@
     },
     {
       "rank": 5,
-      "rosterId": 7,
-      "teamName": "Danbengoa",
-      "displayName": "Danbengoa",
-      "wins": 7,
-      "losses": 5,
-      "ties": 0,
-      "fpts": 1474.38,
-      "fptsAgainst": 1455.94,
-      "faabRemaining": 85,
-      "streak": "1L",
-      "starters": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "nflTeam": "HOU",
-          "isStarter": true
-        },
-        {
-          "id": "4199",
-          "name": "Aaron Jones Sr.",
-          "pos": "RB",
-          "nflTeam": "MIN",
-          "isStarter": true
-        },
-        {
-          "id": "8138",
-          "name": "James Cook III",
-          "pos": "RB",
-          "nflTeam": "BUF",
-          "isStarter": true
-        },
-        {
-          "id": "11624",
-          "name": "Xavier Worthy",
-          "pos": "WR",
-          "nflTeam": "KC",
-          "isStarter": true
-        },
-        {
-          "id": "9500",
-          "name": "Josh Downs",
-          "pos": "WR",
-          "nflTeam": "KC",
-          "isStarter": true
-        },
-        {
-          "id": "4217",
-          "name": "George Kittle",
-          "pos": "TE",
-          "nflTeam": "SF",
-          "isStarter": true
-        },
-        {
-          "id": "11576",
-          "name": "Braelon Allen",
-          "pos": "RB",
-          "nflTeam": "NYJ",
-          "isStarter": true
-        },
-        {
-          "id": "8155",
-          "name": "Breece Hall",
-          "pos": "RB",
-          "nflTeam": "NYJ",
-          "isStarter": true
-        },
-        {
-          "id": "7839",
-          "name": "Evan McPherson",
-          "pos": "K",
-          "nflTeam": "CIN",
-          "isStarter": true
-        },
-        {
-          "id": "BUF",
-          "name": "Buffalo Bills",
-          "pos": "DEF",
-          "nflTeam": "BUF",
-          "isStarter": true
-        }
-      ],
-      "bench": [
-        {
-          "id": "11628",
-          "name": "Marvin Harrison Jr.",
-          "pos": "WR",
-          "nflTeam": "HOU",
-          "isStarter": false
-        },
-        {
-          "id": "12711",
-          "name": "Tyler Loop",
-          "pos": "K",
-          "nflTeam": "BAL",
-          "isStarter": false
-        },
-        {
-          "id": "5849",
-          "name": "Kyler Murray",
-          "pos": "QB",
-          "nflTeam": "MIN",
-          "isStarter": false
-        },
-        {
-          "id": "7002",
-          "name": "Juwan Johnson",
-          "pos": "TE",
-          "nflTeam": "NO",
-          "isStarter": false
-        },
-        {
-          "id": "8150",
-          "name": "Kyren Williams",
-          "pos": "RB",
-          "nflTeam": "LAR",
-          "isStarter": false
-        },
-        {
-          "id": "TB",
-          "name": "Tampa Bay Buccaneers",
-          "pos": "DEF",
-          "nflTeam": "TB",
-          "isStarter": false
-        }
-      ],
-      "totalPlayers": 16
-    },
-    {
-      "rank": 6,
       "rosterId": 5,
       "teamName": "versace4444",
       "displayName": "versace4444",
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0,
-      "fpts": 1647,
-      "fptsAgainst": 1588.48,
+      "fpts": 1764.32,
+      "fptsAgainst": 1700.64,
       "faabRemaining": 100,
-      "streak": "1L",
+      "streak": "1W",
       "starters": [
         {
           "id": "3294",
@@ -943,17 +813,24 @@
           "isStarter": true
         },
         {
-          "id": "12527",
-          "name": "Ashton Jeanty",
+          "id": "6130",
+          "name": "Devin Singletary",
           "pos": "RB",
-          "nflTeam": "LV",
+          "nflTeam": "NYG",
           "isStarter": true
         },
         {
-          "id": "8136",
-          "name": "Rachaad White",
+          "id": "7021",
+          "name": "Rico Dowdle",
           "pos": "RB",
-          "nflTeam": "WAS",
+          "nflTeam": "PIT",
+          "isStarter": true
+        },
+        {
+          "id": "8112",
+          "name": "Drake London",
+          "pos": "WR",
+          "nflTeam": "ATL",
           "isStarter": true
         },
         {
@@ -964,10 +841,10 @@
           "isStarter": true
         },
         {
-          "id": "8146",
-          "name": "Garrett Wilson",
-          "pos": "WR",
-          "nflTeam": "NYJ",
+          "id": "12506",
+          "name": "Harold Fannin Jr.",
+          "pos": "TE",
+          "nflTeam": "CLE",
           "isStarter": true
         },
         {
@@ -975,13 +852,6 @@
           "name": "Darren Waller",
           "pos": "TE",
           "nflTeam": "CAR",
-          "isStarter": true
-        },
-        {
-          "id": "6813",
-          "name": "Jonathan Taylor",
-          "pos": "RB",
-          "nflTeam": "IND",
           "isStarter": true
         },
         {
@@ -999,10 +869,10 @@
           "isStarter": true
         },
         {
-          "id": "IND",
-          "name": "Indianapolis Colts",
+          "id": "GB",
+          "name": "Green Bay Packers",
           "pos": "DEF",
-          "nflTeam": "IND",
+          "nflTeam": "GB",
           "isStarter": true
         }
       ],
@@ -1015,48 +885,48 @@
           "isStarter": false
         },
         {
-          "id": "12491",
-          "name": "Corey Kiner",
+          "id": "12527",
+          "name": "Ashton Jeanty",
           "pos": "RB",
-          "nflTeam": "NE",
+          "nflTeam": "LV",
           "isStarter": false
         },
         {
-          "id": "12506",
-          "name": "Harold Fannin Jr.",
-          "pos": "TE",
-          "nflTeam": "CLE",
-          "isStarter": false
-        },
-        {
-          "id": "7021",
-          "name": "Rico Dowdle",
+          "id": "6813",
+          "name": "Jonathan Taylor",
           "pos": "RB",
-          "nflTeam": "PIT",
+          "nflTeam": "IND",
           "isStarter": false
         },
         {
-          "id": "8112",
-          "name": "Drake London",
+          "id": "8136",
+          "name": "Rachaad White",
+          "pos": "RB",
+          "nflTeam": "WAS",
+          "isStarter": false
+        },
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
           "pos": "WR",
-          "nflTeam": "ATL",
+          "nflTeam": "NYJ",
           "isStarter": false
         }
       ],
       "totalPlayers": 15
     },
     {
-      "rank": 7,
+      "rank": 6,
       "rosterId": 3,
       "teamName": "MALIK BUSINESS",
       "displayName": "elchebu",
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0,
-      "fpts": 1533.9,
-      "fptsAgainst": 1620.1,
+      "fpts": 1645.66,
+      "fptsAgainst": 1678.9,
       "faabRemaining": 10,
-      "streak": "1W",
+      "streak": "2W",
       "starters": [
         {
           "id": "11560",
@@ -1115,10 +985,10 @@
           "isStarter": true
         },
         {
-          "id": "12185",
-          "name": "Spencer Shrader",
+          "id": "1433",
+          "name": "Brandon McManus",
           "pos": "K",
-          "nflTeam": "IND",
+          "nflTeam": "LAR",
           "isStarter": true
         },
         {
@@ -1145,10 +1015,10 @@
           "isStarter": false
         },
         {
-          "id": "12545",
-          "name": "Tyler Shough",
-          "pos": "QB",
-          "nflTeam": "NO",
+          "id": "12185",
+          "name": "Spencer Shrader",
+          "pos": "K",
+          "nflTeam": "IND",
           "isStarter": false
         },
         {
@@ -1176,17 +1046,147 @@
       "totalPlayers": 16
     },
     {
+      "rank": 7,
+      "rosterId": 7,
+      "teamName": "Danbengoa",
+      "displayName": "Danbengoa",
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "fpts": 1584,
+      "fptsAgainst": 1578.38,
+      "faabRemaining": 85,
+      "streak": "2L",
+      "starters": [
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "nflTeam": "HOU",
+          "isStarter": true
+        },
+        {
+          "id": "4199",
+          "name": "Aaron Jones Sr.",
+          "pos": "RB",
+          "nflTeam": "MIN",
+          "isStarter": true
+        },
+        {
+          "id": "8138",
+          "name": "James Cook III",
+          "pos": "RB",
+          "nflTeam": "BUF",
+          "isStarter": true
+        },
+        {
+          "id": "11624",
+          "name": "Xavier Worthy",
+          "pos": "WR",
+          "nflTeam": "KC",
+          "isStarter": true
+        },
+        {
+          "id": "9500",
+          "name": "Josh Downs",
+          "pos": "WR",
+          "nflTeam": "KC",
+          "isStarter": true
+        },
+        {
+          "id": "4217",
+          "name": "George Kittle",
+          "pos": "TE",
+          "nflTeam": "SF",
+          "isStarter": true
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "pos": "RB",
+          "nflTeam": "LAR",
+          "isStarter": true
+        },
+        {
+          "id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "pos": "WR",
+          "nflTeam": "HOU",
+          "isStarter": true
+        },
+        {
+          "id": "7839",
+          "name": "Evan McPherson",
+          "pos": "K",
+          "nflTeam": "CIN",
+          "isStarter": true
+        },
+        {
+          "id": "TB",
+          "name": "Tampa Bay Buccaneers",
+          "pos": "DEF",
+          "nflTeam": "TB",
+          "isStarter": true
+        }
+      ],
+      "bench": [
+        {
+          "id": "11576",
+          "name": "Braelon Allen",
+          "pos": "RB",
+          "nflTeam": "NYJ",
+          "isStarter": false
+        },
+        {
+          "id": "12711",
+          "name": "Tyler Loop",
+          "pos": "K",
+          "nflTeam": "BAL",
+          "isStarter": false
+        },
+        {
+          "id": "5849",
+          "name": "Kyler Murray",
+          "pos": "QB",
+          "nflTeam": "MIN",
+          "isStarter": false
+        },
+        {
+          "id": "7002",
+          "name": "Juwan Johnson",
+          "pos": "TE",
+          "nflTeam": "NO",
+          "isStarter": false
+        },
+        {
+          "id": "8155",
+          "name": "Breece Hall",
+          "pos": "RB",
+          "nflTeam": "NYJ",
+          "isStarter": false
+        },
+        {
+          "id": "BUF",
+          "name": "Buffalo Bills",
+          "pos": "DEF",
+          "nflTeam": "BUF",
+          "isStarter": false
+        }
+      ],
+      "totalPlayers": 16
+    },
+    {
       "rank": 8,
       "rosterId": 8,
       "teamName": "DonaldTrumpGoat",
       "displayName": "DonaldTrumpGoat",
-      "wins": 5,
+      "wins": 6,
       "losses": 7,
       "ties": 0,
-      "fpts": 1507.34,
-      "fptsAgainst": 1612.16,
+      "fpts": 1629.78,
+      "fptsAgainst": 1721.78,
       "faabRemaining": 14,
-      "streak": "2L",
+      "streak": "1W",
       "starters": [
         {
           "id": "6770",
@@ -1196,10 +1196,10 @@
           "isStarter": true
         },
         {
-          "id": "3198",
-          "name": "Derrick Henry",
+          "id": "7543",
+          "name": "Travis Etienne Jr.",
           "pos": "RB",
-          "nflTeam": "BAL",
+          "nflTeam": "NO",
           "isStarter": true
         },
         {
@@ -1231,24 +1231,24 @@
           "isStarter": true
         },
         {
-          "id": "11631",
-          "name": "Brian Thomas Jr.",
-          "pos": "WR",
-          "nflTeam": "JAX",
-          "isStarter": true
-        },
-        {
-          "id": "7543",
-          "name": "Travis Etienne Jr.",
+          "id": "3198",
+          "name": "Derrick Henry",
           "pos": "RB",
-          "nflTeam": "NO",
+          "nflTeam": "BAL",
           "isStarter": true
         },
         {
-          "id": "5119",
-          "name": "Jason Sanders",
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "pos": "WR",
+          "nflTeam": "MIA",
+          "isStarter": true
+        },
+        {
+          "id": "2747",
+          "name": "Jason Myers",
           "pos": "K",
-          "nflTeam": "NYJ",
+          "nflTeam": "SEA",
           "isStarter": true
         },
         {
@@ -1268,13 +1268,6 @@
           "isStarter": false
         },
         {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "pos": "WR",
-          "nflTeam": "MIA",
-          "isStarter": false
-        },
-        {
           "id": "3214",
           "name": "Hunter Henry",
           "pos": "TE",
@@ -1282,10 +1275,17 @@
           "isStarter": false
         },
         {
-          "id": "4993",
-          "name": "Mike Gesicki",
-          "pos": "TE",
-          "nflTeam": "CIN",
+          "id": "5119",
+          "name": "Jason Sanders",
+          "pos": "K",
+          "nflTeam": "NYJ",
+          "isStarter": false
+        },
+        {
+          "id": "6783",
+          "name": "Jerry Jeudy",
+          "pos": "WR",
+          "nflTeam": "CLE",
           "isStarter": false
         },
         {
@@ -1307,16 +1307,160 @@
     },
     {
       "rank": 9,
+      "rosterId": 6,
+      "teamName": "carloverditraconis",
+      "displayName": "carloverditraconis",
+      "wins": 4,
+      "losses": 9,
+      "ties": 0,
+      "fpts": 1575.92,
+      "fptsAgainst": 1637.14,
+      "faabRemaining": 80,
+      "streak": "1W",
+      "starters": [
+        {
+          "id": "1166",
+          "name": "Kirk Cousins",
+          "pos": "QB",
+          "nflTeam": "MIN",
+          "isStarter": true
+        },
+        {
+          "id": "4034",
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "nflTeam": "SF",
+          "isStarter": true
+        },
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "nflTeam": "DEN",
+          "isStarter": true
+        },
+        {
+          "id": "13346",
+          "name": "Denzel Boston",
+          "pos": "WR",
+          "nflTeam": "CLE",
+          "isStarter": true
+        },
+        {
+          "id": "11637",
+          "name": "Keon Coleman",
+          "pos": "WR",
+          "nflTeam": "BUF",
+          "isStarter": true
+        },
+        {
+          "id": "7600",
+          "name": "Pat Freiermuth",
+          "pos": "TE",
+          "nflTeam": "PIT",
+          "isStarter": true
+        },
+        {
+          "id": "1479",
+          "name": "Keenan Allen",
+          "pos": "WR",
+          "nflTeam": "SF",
+          "isStarter": true
+        },
+        {
+          "id": "13279",
+          "name": "Carnell Tate",
+          "pos": "WR",
+          "nflTeam": "TEN",
+          "isStarter": true
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "pos": "K",
+          "nflTeam": "MIN",
+          "isStarter": true
+        },
+        {
+          "id": "DEN",
+          "name": "Denver Broncos",
+          "pos": "DEF",
+          "nflTeam": "DEN",
+          "isStarter": true
+        }
+      ],
+      "bench": [
+        {
+          "id": "10218",
+          "name": "Xavier Hutchinson",
+          "pos": "WR",
+          "nflTeam": "HOU",
+          "isStarter": false
+        },
+        {
+          "id": "10232",
+          "name": "Michael Wilson",
+          "pos": "WR",
+          "nflTeam": "ARI",
+          "isStarter": false
+        },
+        {
+          "id": "12536",
+          "name": "Jaylin Noel",
+          "pos": "WR",
+          "nflTeam": "HOU",
+          "isStarter": false
+        },
+        {
+          "id": "2133",
+          "name": "Davante Adams",
+          "pos": "WR",
+          "nflTeam": "LAR",
+          "isStarter": false
+        },
+        {
+          "id": "421",
+          "name": "Matthew Stafford",
+          "pos": "QB",
+          "nflTeam": "LAR",
+          "isStarter": false
+        },
+        {
+          "id": "5022",
+          "name": "Dallas Goedert",
+          "pos": "TE",
+          "nflTeam": "PHI",
+          "isStarter": false
+        },
+        {
+          "id": "6650",
+          "name": "Chase McLaughlin",
+          "pos": "K",
+          "nflTeam": "TB",
+          "isStarter": false
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "pos": "DEF",
+          "nflTeam": "MIN",
+          "isStarter": false
+        }
+      ],
+      "totalPlayers": 18
+    },
+    {
+      "rank": 10,
       "rosterId": 12,
       "teamName": "DaniAlva08",
       "displayName": "DaniAlva08",
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "fpts": 1355.66,
-      "fptsAgainst": 1536.72,
+      "fpts": 1414.46,
+      "fptsAgainst": 1648.48,
       "faabRemaining": 100,
-      "streak": "1W",
+      "streak": "1L",
       "starters": [
         {
           "id": "96",
@@ -1429,161 +1573,17 @@
       "totalPlayers": 15
     },
     {
-      "rank": 10,
-      "rosterId": 6,
-      "teamName": "carloverditraconis",
-      "displayName": "carloverditraconis",
-      "wins": 3,
-      "losses": 9,
-      "ties": 0,
-      "fpts": 1414.64,
-      "fptsAgainst": 1533.06,
-      "faabRemaining": 80,
-      "streak": "1L",
-      "starters": [
-        {
-          "id": "1166",
-          "name": "Kirk Cousins",
-          "pos": "QB",
-          "nflTeam": "MIN",
-          "isStarter": true
-        },
-        {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "pos": "RB",
-          "nflTeam": "SF",
-          "isStarter": true
-        },
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "nflTeam": "DEN",
-          "isStarter": true
-        },
-        {
-          "id": "10218",
-          "name": "Xavier Hutchinson",
-          "pos": "WR",
-          "nflTeam": "HOU",
-          "isStarter": true
-        },
-        {
-          "id": "11637",
-          "name": "Keon Coleman",
-          "pos": "WR",
-          "nflTeam": "BUF",
-          "isStarter": true
-        },
-        {
-          "id": "5022",
-          "name": "Dallas Goedert",
-          "pos": "TE",
-          "nflTeam": "PHI",
-          "isStarter": true
-        },
-        {
-          "id": "13276",
-          "name": "Omar Cooper Jr.",
-          "pos": "WR",
-          "nflTeam": "NYJ",
-          "isStarter": true
-        },
-        {
-          "id": "13279",
-          "name": "Carnell Tate",
-          "pos": "WR",
-          "nflTeam": "TEN",
-          "isStarter": true
-        },
-        {
-          "id": "11792",
-          "name": "Will Reichard",
-          "pos": "K",
-          "nflTeam": "MIN",
-          "isStarter": true
-        },
-        {
-          "id": "DEN",
-          "name": "Denver Broncos",
-          "pos": "DEF",
-          "nflTeam": "DEN",
-          "isStarter": true
-        }
-      ],
-      "bench": [
-        {
-          "id": "10232",
-          "name": "Michael Wilson",
-          "pos": "WR",
-          "nflTeam": "ARI",
-          "isStarter": false
-        },
-        {
-          "id": "12536",
-          "name": "Jaylin Noel",
-          "pos": "WR",
-          "nflTeam": "HOU",
-          "isStarter": false
-        },
-        {
-          "id": "1479",
-          "name": "Keenan Allen",
-          "pos": "WR",
-          "nflTeam": "SF",
-          "isStarter": false
-        },
-        {
-          "id": "2133",
-          "name": "Davante Adams",
-          "pos": "WR",
-          "nflTeam": "LAR",
-          "isStarter": false
-        },
-        {
-          "id": "421",
-          "name": "Matthew Stafford",
-          "pos": "QB",
-          "nflTeam": "LAR",
-          "isStarter": false
-        },
-        {
-          "id": "6650",
-          "name": "Chase McLaughlin",
-          "pos": "K",
-          "nflTeam": "TB",
-          "isStarter": false
-        },
-        {
-          "id": "7600",
-          "name": "Pat Freiermuth",
-          "pos": "TE",
-          "nflTeam": "PIT",
-          "isStarter": false
-        },
-        {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "pos": "DEF",
-          "nflTeam": "MIN",
-          "isStarter": false
-        }
-      ],
-      "totalPlayers": 18
-    },
-    {
       "rank": 11,
       "rosterId": 2,
       "teamName": "Carlosso",
       "displayName": "Carlosso",
-      "wins": 3,
+      "wins": 4,
       "losses": 9,
       "ties": 0,
-      "fpts": 1238.1,
-      "fptsAgainst": 1530.24,
+      "fpts": 1361.7,
+      "fptsAgainst": 1613.16,
       "faabRemaining": 100,
-      "streak": "1W",
+      "streak": "2W",
       "starters": [
         {
           "id": "9228",
@@ -1708,12 +1708,12 @@
       "teamName": "Osante",
       "displayName": "Osante",
       "wins": 2,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "fpts": 1218.06,
-      "fptsAgainst": 1662.66,
+      "fpts": 1300.98,
+      "fptsAgainst": 1786.26,
       "faabRemaining": 100,
-      "streak": "5L",
+      "streak": "6L",
       "starters": [
         {
           "id": "11563",
@@ -1830,91 +1830,91 @@
     {
       "matchupId": "1",
       "teamA": {
-        "rosterId": 3,
-        "teamName": "MALIK BUSINESS",
-        "displayName": "elchebu",
-        "record": "6-6"
+        "rosterId": 2,
+        "teamName": "Carlosso",
+        "displayName": "Carlosso",
+        "record": "4-9"
       },
       "teamB": {
         "rosterId": 12,
         "teamName": "DaniAlva08",
         "displayName": "DaniAlva08",
-        "record": "4-8"
+        "record": "4-9"
       }
     },
     {
       "matchupId": "2",
       "teamA": {
-        "rosterId": 2,
-        "teamName": "Carlosso",
-        "displayName": "Carlosso",
-        "record": "3-9"
-      },
-      "teamB": {
-        "rosterId": 4,
-        "teamName": "Osante",
-        "displayName": "Osante",
-        "record": "2-10"
-      }
-    },
-    {
-      "matchupId": "3",
-      "teamA": {
-        "rosterId": 5,
-        "teamName": "versace4444",
-        "displayName": "versace4444",
-        "record": "6-6"
+        "rosterId": 3,
+        "teamName": "MALIK BUSINESS",
+        "displayName": "elchebu",
+        "record": "7-6"
       },
       "teamB": {
         "rosterId": 10,
         "teamName": "Cee Dee’z Nuts",
         "displayName": "channels98",
-        "record": "7-5"
+        "record": "7-6"
       }
     },
     {
-      "matchupId": "4",
+      "matchupId": "3",
       "teamA": {
-        "rosterId": 6,
-        "teamName": "carloverditraconis",
-        "displayName": "carloverditraconis",
-        "record": "3-9"
+        "rosterId": 4,
+        "teamName": "Osante",
+        "displayName": "Osante",
+        "record": "2-11"
       },
       "teamB": {
         "rosterId": 11,
         "teamName": "Emi69Hb",
         "displayName": "Emi69Hb",
-        "record": "9-3"
+        "record": "9-4"
       }
     },
     {
-      "matchupId": "5",
+      "matchupId": "4",
       "teamA": {
-        "rosterId": 1,
-        "teamName": "Bowers Rangers",
-        "displayName": "brianallenrm",
-        "record": "10-2"
+        "rosterId": 5,
+        "teamName": "versace4444",
+        "displayName": "versace4444",
+        "record": "7-6"
       },
       "teamB": {
         "rosterId": 9,
         "teamName": "SanzFC",
         "displayName": "SanzFC",
-        "record": "10-2"
+        "record": "11-2"
       }
     },
     {
-      "matchupId": "6",
+      "matchupId": "5",
       "teamA": {
-        "rosterId": 7,
-        "teamName": "Danbengoa",
-        "displayName": "Danbengoa",
-        "record": "7-5"
+        "rosterId": 6,
+        "teamName": "carloverditraconis",
+        "displayName": "carloverditraconis",
+        "record": "4-9"
       },
       "teamB": {
         "rosterId": 8,
         "teamName": "DonaldTrumpGoat",
         "displayName": "DonaldTrumpGoat",
-        "record": "5-7"
+        "record": "6-7"
+      }
+    },
+    {
+      "matchupId": "6",
+      "teamA": {
+        "rosterId": 1,
+        "teamName": "Bowers Rangers",
+        "displayName": "brianallenrm",
+        "record": "10-3"
+      },
+      "teamB": {
+        "rosterId": 7,
+        "teamName": "Danbengoa",
+        "displayName": "Danbengoa",
+        "record": "7-6"
       }
     }
   ],
@@ -2002,33 +2002,40 @@
       "topPoints": "181.52",
       "bottomTeam": "Osante (@Osante)",
       "bottomPoints": "45.66"
+    },
+    {
+      "week": 13,
+      "topTeam": "carloverditraconis (@carloverditraconis)",
+      "topPoints": "161.28",
+      "bottomTeam": "DaniAlva08 (@DaniAlva08)",
+      "bottomPoints": "58.80"
     }
   ],
   "trendingAdds": [
     {
-      "playerId": "13322",
-      "name": "Sam Roush",
-      "pos": "TE",
-      "team": "CHI",
-      "count": 2303952,
+      "playerId": "11729",
+      "name": "Sione Vaki",
+      "pos": "RB",
+      "team": "DET",
+      "count": 2024498,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "13285",
-      "name": "Malachi Fields",
+      "playerId": "12492",
+      "name": "Pat Bryant",
       "pos": "WR",
-      "team": "NYG",
-      "count": 1017415,
+      "team": "DEN",
+      "count": 1761200,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "11562",
-      "name": "Spencer Rattler",
-      "pos": "QB",
-      "team": "NO",
-      "count": 904128,
+      "playerId": "CLE",
+      "name": "Cleveland Browns",
+      "pos": "DEF",
+      "team": "CLE",
+      "count": 1304317,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
@@ -2037,169 +2044,124 @@
       "name": "Shedeur Sanders",
       "pos": "QB",
       "team": "CLE",
-      "count": 804544,
+      "count": 631184,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "11557",
-      "name": "Joe Milton",
-      "pos": "QB",
-      "team": "PHI",
-      "count": 703924,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "12718",
-      "name": "Konata Mumpfield",
-      "pos": "WR",
-      "team": "LAR",
-      "count": 421479,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "6783",
-      "name": "Jerry Jeudy",
-      "pos": "WR",
-      "team": "CLE",
-      "count": 407727,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "1433",
-      "name": "Brandon McManus",
-      "pos": "K",
-      "team": "LAR",
-      "count": 387112,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "4943",
-      "name": "Sam Darnold",
-      "pos": "QB",
-      "team": "SEA",
-      "count": 385704,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "12540",
-      "name": "Chimere Dike",
-      "pos": "WR",
-      "team": "TEN",
-      "count": 345987,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "12533",
-      "name": "Jacory Croskey-Merritt",
+      "playerId": "11579",
+      "name": "Audric Estime",
       "pos": "RB",
-      "team": "WAS",
-      "count": 317376,
+      "team": "NO",
+      "count": 496656,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "6083",
+      "name": "Matt Gay",
+      "pos": "K",
+      "team": "LV",
+      "count": 495495,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "2505",
+      "name": "Darren Waller",
+      "pos": "TE",
+      "team": "CAR",
+      "count": 433737,
       "isAvailable": false,
-      "owner": "Cee Dee’z Nuts (channels98)"
+      "owner": "versace4444 (versace4444)"
+    },
+    {
+      "playerId": "11435",
+      "name": "Emanuel Wilson",
+      "pos": "RB",
+      "team": "SEA",
+      "count": 391140,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "13269",
+      "name": "Fernando Mendoza",
+      "pos": "QB",
+      "team": "LV",
+      "count": 370296,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB",
+      "team": "DET",
+      "count": 294568,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "LV",
+      "name": "Las Vegas Raiders",
+      "pos": "DEF",
+      "team": "LV",
+      "count": 270372,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "CHI",
+      "name": "Chicago Bears",
+      "pos": "DEF",
+      "team": "CHI",
+      "count": 187379,
+      "isAvailable": false,
+      "owner": "SanzFC (SanzFC)"
+    },
+    {
+      "playerId": "13421",
+      "name": "Eli Raridon",
+      "pos": "TE",
+      "team": "NE",
+      "count": 179284,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
       "playerId": "11603",
       "name": "AJ Barner",
       "pos": "TE",
       "team": "SEA",
-      "count": 314826,
+      "count": 163794,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "TB",
-      "name": "Tampa Bay Buccaneers",
+      "playerId": "SEA",
+      "name": "Seattle Seahawks",
       "pos": "DEF",
-      "team": "TB",
-      "count": 314340,
-      "isAvailable": false,
-      "owner": "Danbengoa (Danbengoa)"
-    },
-    {
-      "playerId": "7553",
-      "name": "Kyle Pitts Sr.",
-      "pos": "TE",
-      "team": "ATL",
-      "count": 281036,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "8135",
-      "name": "Treylon Burks",
-      "pos": "WR",
-      "team": "WAS",
-      "count": 248360,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "11577",
-      "name": "Will Shipley",
-      "pos": "RB",
-      "team": "PHI",
-      "count": 243664,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "13294",
-      "name": "Makai Lemon",
-      "pos": "WR",
-      "team": "PHI",
-      "count": 222380,
-      "isAvailable": false,
-      "owner": "DaniAlva08 (DaniAlva08)"
-    },
-    {
-      "playerId": "9756",
-      "name": "Jordan Addison",
-      "pos": "WR",
-      "team": "MIN",
-      "count": 215748,
-      "isAvailable": false,
-      "owner": "Osante (Osante)"
-    },
-    {
-      "playerId": "8132",
-      "name": "Tyler Allgeier",
-      "pos": "RB",
-      "team": "ARI",
-      "count": 213815,
-      "isAvailable": false,
-      "owner": "Carlosso (Carlosso)"
-    },
-    {
-      "playerId": "SF",
-      "name": "San Francisco 49ers",
-      "pos": "DEF",
-      "team": "SF",
-      "count": 203391,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "4039",
-      "name": "Cooper Kupp",
-      "pos": "WR",
       "team": "SEA",
-      "count": 203214,
+      "count": 157520,
+      "isAvailable": false,
+      "owner": "Cee Dee’z Nuts (channels98)"
+    },
+    {
+      "playerId": "JAX",
+      "name": "Jacksonville Jaguars",
+      "pos": "DEF",
+      "team": "JAX",
+      "count": 150336,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "13968",
-      "name": "Drew Stevens",
+      "playerId": "2020",
+      "name": "Cairo Santos",
       "pos": "K",
-      "team": "WAS",
-      "count": 186958,
+      "team": "CHI",
+      "count": 146384,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
@@ -2208,164 +2170,209 @@
       "name": "Devaughn Vele",
       "pos": "WR",
       "team": "NO",
-      "count": 153657,
+      "count": 142961,
       "isAvailable": false,
       "owner": "Carlosso (Carlosso)"
     },
     {
-      "playerId": "13394",
-      "name": "Josh Cameron",
+      "playerId": "12520",
+      "name": "Xavier Restrepo",
       "pos": "WR",
-      "team": "JAX",
-      "count": 152942,
-      "isAvailable": false,
-      "owner": "Cee Dee’z Nuts (channels98)"
+      "team": "TEN",
+      "count": 137456,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "DET",
-      "name": "Detroit Lions",
-      "pos": "DEF",
-      "team": "DET",
-      "count": 145503,
-      "isAvailable": false,
-      "owner": "Osante (Osante)"
-    }
-  ],
-  "trendingDrops": [
-    {
-      "playerId": "4017",
-      "name": "Deshaun Watson",
+      "playerId": "9228",
+      "name": "Bryce Young",
       "pos": "QB",
-      "team": "CLE",
-      "count": 986800,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "12545",
-      "name": "Tyler Shough",
-      "pos": "QB",
-      "team": "NO",
-      "count": 821248,
-      "isAvailable": false,
-      "owner": "MALIK BUSINESS (elchebu)"
-    },
-    {
-      "playerId": "11610",
-      "name": "Malik Washington",
-      "pos": "WR",
-      "team": "MIA",
-      "count": 725312,
-      "isAvailable": false,
-      "owner": "SanzFC (SanzFC)"
-    },
-    {
-      "playerId": "WAS",
-      "name": "Washington Commanders",
-      "pos": "DEF",
-      "team": "WAS",
-      "count": 484071,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "JAX",
-      "name": "Jacksonville Jaguars",
-      "pos": "DEF",
-      "team": "JAX",
-      "count": 454260,
-      "isAvailable": false,
-      "owner": "Bowers Rangers (brianallenrm)"
-    },
-    {
-      "playerId": "NYG",
-      "name": "New York Giants",
-      "pos": "DEF",
-      "team": "NYG",
-      "count": 420124,
-      "isAvailable": true,
-      "owner": "DISPONIBLE (Free Agent / Waivers)"
-    },
-    {
-      "playerId": "11783",
-      "name": "Ryan Flournoy",
-      "pos": "WR",
-      "team": "DAL",
-      "count": 363008,
-      "isAvailable": false,
-      "owner": "MALIK BUSINESS (elchebu)"
-    },
-    {
-      "playerId": "2505",
-      "name": "Darren Waller",
-      "pos": "TE",
       "team": "CAR",
-      "count": 319707,
+      "count": 128208,
       "isAvailable": false,
-      "owner": "versace4444 (versace4444)"
+      "owner": "Carlosso (Carlosso)"
     },
     {
       "playerId": "9482",
       "name": "Michael Mayer",
       "pos": "TE",
       "team": "LV",
-      "count": 309123,
-      "isAvailable": false,
-      "owner": "Bowers Rangers (brianallenrm)"
-    },
-    {
-      "playerId": "10218",
-      "name": "Xavier Hutchinson",
-      "pos": "WR",
-      "team": "HOU",
-      "count": 308014,
-      "isAvailable": false,
-      "owner": "carloverditraconis (carloverditraconis)"
-    },
-    {
-      "playerId": "CLE",
-      "name": "Cleveland Browns",
-      "pos": "DEF",
-      "team": "CLE",
-      "count": 286699,
+      "count": 127980,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "5012",
-      "name": "Mark Andrews",
-      "pos": "TE",
-      "team": "BAL",
-      "count": 269775,
-      "isAvailable": false,
-      "owner": "Osante (Osante)"
+      "playerId": "1264",
+      "name": "Justin Tucker",
+      "pos": "K",
+      "team": "KC",
+      "count": 127860,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "5119",
-      "name": "Jason Sanders",
-      "pos": "K",
-      "team": "NYJ",
-      "count": 253560,
+      "playerId": "9480",
+      "name": "Brenton Strange",
+      "pos": "TE",
+      "team": "JAX",
+      "count": 126864,
+      "isAvailable": false,
+      "owner": "DaniAlva08 (DaniAlva08)"
+    },
+    {
+      "playerId": "13296",
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "team": "MIA",
+      "count": 111048,
       "isAvailable": false,
       "owner": "DonaldTrumpGoat (DonaldTrumpGoat)"
     },
     {
-      "playerId": "3271",
-      "name": "Tyler Higbee",
+      "playerId": "5995",
+      "name": "Justice Hill",
+      "pos": "RB",
+      "team": "BAL",
+      "count": 111033,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    }
+  ],
+  "trendingDrops": [
+    {
+      "playerId": "10219",
+      "name": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "team": "JAX",
+      "count": 633402,
+      "isAvailable": false,
+      "owner": "Bowers Rangers (brianallenrm)"
+    },
+    {
+      "playerId": "6130",
+      "name": "Devin Singletary",
+      "pos": "RB",
+      "team": "NYG",
+      "count": 582759,
+      "isAvailable": false,
+      "owner": "versace4444 (versace4444)"
+    },
+    {
+      "playerId": "13322",
+      "name": "Sam Roush",
       "pos": "TE",
-      "team": "LAR",
-      "count": 248787,
+      "team": "CHI",
+      "count": 539063,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
     },
     {
-      "playerId": "NE",
-      "name": "New England Patriots",
+      "playerId": "WAS",
+      "name": "Washington Commanders",
       "pos": "DEF",
-      "team": "NE",
-      "count": 214767,
+      "team": "WAS",
+      "count": 427245,
       "isAvailable": true,
       "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "9506",
+      "name": "Sean Tucker",
+      "pos": "RB",
+      "team": "TB",
+      "count": 344421,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "1433",
+      "name": "Brandon McManus",
+      "pos": "K",
+      "team": "LAR",
+      "count": 250136,
+      "isAvailable": false,
+      "owner": "MALIK BUSINESS (elchebu)"
+    },
+    {
+      "playerId": "12540",
+      "name": "Chimere Dike",
+      "pos": "WR",
+      "team": "TEN",
+      "count": 244395,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "13286",
+      "name": "Jadarian Price",
+      "pos": "RB",
+      "team": "SEA",
+      "count": 238356,
+      "isAvailable": false,
+      "owner": "MALIK BUSINESS (elchebu)"
+    },
+    {
+      "playerId": "13285",
+      "name": "Malachi Fields",
+      "pos": "WR",
+      "team": "NYG",
+      "count": 219115,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "TB",
+      "name": "Tampa Bay Buccaneers",
+      "pos": "DEF",
+      "team": "TB",
+      "count": 197710,
+      "isAvailable": false,
+      "owner": "Danbengoa (Danbengoa)"
+    },
+    {
+      "playerId": "11533",
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": "DAL",
+      "count": 197155,
+      "isAvailable": false,
+      "owner": "Cee Dee’z Nuts (channels98)"
+    },
+    {
+      "playerId": "11783",
+      "name": "Ryan Flournoy",
+      "pos": "WR",
+      "team": "DAL",
+      "count": 196776,
+      "isAvailable": false,
+      "owner": "MALIK BUSINESS (elchebu)"
+    },
+    {
+      "playerId": "4943",
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "team": "SEA",
+      "count": 193074,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "4039",
+      "name": "Cooper Kupp",
+      "pos": "WR",
+      "team": "SEA",
+      "count": 177648,
+      "isAvailable": true,
+      "owner": "DISPONIBLE (Free Agent / Waivers)"
+    },
+    {
+      "playerId": "13281",
+      "name": "Jordyn Tyson",
+      "pos": "WR",
+      "team": "NO",
+      "count": 171080,
+      "isAvailable": false,
+      "owner": "DonaldTrumpGoat (DonaldTrumpGoat)"
     }
   ],
   "recentTransactions": [
@@ -2373,180 +2380,196 @@
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
-      "created": 1795974186310,
+      "created": 1796502965658,
       "settings": null,
-      "leg": 12,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "1268709498130804736",
+      "transaction_id": "1435041084659990528",
+      "adds": {
+        "9753": 1
+      },
+      "consenter_ids": [
+        1
+      ],
+      "drops": {
+        "13337": 1
+      },
+      "roster_ids": [
+        1
+      ],
+      "status_updated": 1796502965658,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796450027593,
+      "settings": null,
+      "leg": 13,
       "draft_picks": [],
       "creator": "1399478599907581952",
-      "transaction_id": "1432823223325581312",
+      "transaction_id": "1434819046322237440",
       "adds": {
-        "8408": 11
+        "PHI": 11
       },
       "consenter_ids": [
         11
       ],
-      "drops": {
-        "3271": 11
-      },
+      "drops": null,
       "roster_ids": [
         11
       ],
-      "status_updated": 1795974186310,
+      "status_updated": 1796450027593,
       "waiver_budget": []
     },
     {
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
-      "created": 1795973293175,
+      "created": 1796449973464,
       "settings": null,
-      "leg": 12,
+      "leg": 13,
       "draft_picks": [],
-      "creator": "1268709498130804736",
-      "transaction_id": "1432819477245865984",
-      "adds": {
-        "9482": 1
-      },
+      "creator": "1399478599907581952",
+      "transaction_id": "1434818819284557824",
+      "adds": null,
       "consenter_ids": [
-        1
+        11
       ],
       "drops": {
-        "SF": 1
+        "DAL": 11
       },
       "roster_ids": [
-        1
+        11
       ],
-      "status_updated": 1795973293175,
+      "status_updated": 1796449973464,
       "waiver_budget": []
     },
     {
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
-      "created": 1795835117268,
+      "created": 1796431596585,
       "settings": null,
-      "leg": 12,
+      "leg": 13,
       "draft_picks": [],
       "creator": "1269051904084680704",
-      "transaction_id": "1432239925486419968",
+      "transaction_id": "1434741741071659008",
       "adds": {
+        "2747": 8
+      },
+      "consenter_ids": [
+        8
+      ],
+      "drops": {
         "11631": 8
       },
-      "consenter_ids": [
-        8
-      ],
-      "drops": {
-        "11625": 8
-      },
       "roster_ids": [
         8
       ],
-      "status_updated": 1795835117268,
+      "status_updated": 1796431596585,
       "waiver_budget": []
     },
     {
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
-      "created": 1795820028907,
+      "created": 1796428199468,
       "settings": null,
-      "leg": 12,
+      "leg": 13,
       "draft_picks": [],
-      "creator": "1396188682104365056",
-      "transaction_id": "1432176640313548800",
+      "creator": "1397120880978436096",
+      "transaction_id": "1434727492530212864",
       "adds": {
-        "1373": 9
+        "6130": 5
       },
       "consenter_ids": [
-        9
+        5
       ],
       "drops": {
-        "6806": 9
+        "12491": 5
       },
       "roster_ids": [
-        9
+        5
       ],
-      "status_updated": 1795820028907,
-      "waiver_budget": []
-    },
-    {
-      "status": "complete",
-      "type": "waiver",
-      "metadata": {
-        "notes": "Your waiver claim was processed successfully!"
-      },
-      "created": 1795813124891,
-      "settings": {
-        "seq": 0,
-        "waiver_bid": 0
-      },
-      "leg": 12,
-      "draft_picks": [],
-      "creator": "1268709498130804736",
-      "transaction_id": "1432147682767417344",
-      "adds": {
-        "10219": 1
-      },
-      "consenter_ids": [
-        1
-      ],
-      "drops": {
-        "13346": 1
-      },
-      "roster_ids": [
-        1
-      ],
-      "status_updated": 1795969411487,
+      "status_updated": 1796428199468,
       "waiver_budget": []
     },
     {
       "status": "complete",
       "type": "free_agent",
       "metadata": null,
-      "created": 1795799808446,
+      "created": 1796405522012,
       "settings": null,
-      "leg": 12,
-      "draft_picks": [],
-      "creator": "1398119543183814656",
-      "transaction_id": "1432091829553078272",
-      "adds": {
-        "13394": 10
-      },
-      "consenter_ids": [
-        10
-      ],
-      "drops": {
-        "10219": 10
-      },
-      "roster_ids": [
-        10
-      ],
-      "status_updated": 1795799808446,
-      "waiver_budget": []
-    },
-    {
-      "status": "complete",
-      "type": "free_agent",
-      "metadata": null,
-      "created": 1795747482483,
-      "settings": null,
-      "leg": 12,
+      "leg": 13,
       "draft_picks": [],
       "creator": "1397669139924987904",
-      "transaction_id": "1431872358557175808",
+      "transaction_id": "1434632376381620224",
       "adds": {
-        "1479": 6
+        "13346": 6
       },
       "consenter_ids": [
         6
       ],
       "drops": {
-        "12499": 6
+        "13276": 6
       },
       "roster_ids": [
         6
       ],
-      "status_updated": 1795747482483,
+      "status_updated": 1796405522012,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796328729237,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "1283649836570144768",
+      "transaction_id": "1434310284138254336",
+      "adds": {
+        "1433": 3
+      },
+      "consenter_ids": [
+        3
+      ],
+      "drops": {
+        "12545": 3
+      },
+      "roster_ids": [
+        3
+      ],
+      "status_updated": 1796328729237,
+      "waiver_budget": []
+    },
+    {
+      "status": "complete",
+      "type": "free_agent",
+      "metadata": null,
+      "created": 1796249064469,
+      "settings": null,
+      "leg": 13,
+      "draft_picks": [],
+      "creator": "1397120880978436096",
+      "transaction_id": "1433976145887383552",
+      "adds": {
+        "GB": 5
+      },
+      "consenter_ids": [
+        5
+      ],
+      "drops": {
+        "IND": 5
+      },
+      "roster_ids": [
+        5
+      ],
+      "status_updated": 1796249064469,
       "waiver_budget": []
     }
   ]
