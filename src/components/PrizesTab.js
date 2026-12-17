@@ -17,7 +17,7 @@ export function renderPrizesTab(teams = [], league = {}, isPreDraft = false, wee
           Premios, Castigos &amp; Datos de Pago
         </h2>
         <p style="font-size:.86rem; color:var(--c-muted); margin-top:.35rem; max-width:640px; line-height:1.5;">
-          Bolsa acumulada de <strong>$7,200 MXN</strong>. Ya se han disputado y repartido <strong>$3,900 MXN</strong> correspondientes a las Semanas 1 a la 13.
+          Bolsa acumulada de <strong>$7,200 MXN</strong>. ¡Se completó la temporada regular! Se repartieron los <strong>$4,200 MXN</strong> de las 14 semanas y ahora se disputan los <strong>$2,700 MXN del Gran Campeón</strong> en Playoffs.
         </p>
       </div>
       <div style="display:flex; flex-direction:column; gap:.5rem; align-items:flex-end;">
@@ -33,7 +33,7 @@ export function renderPrizesTab(teams = [], league = {}, isPreDraft = false, wee
     <div class="prize-box weekly">
       <div class="prize-label">Premio Semanal (14 Semanas)</div>
       <div class="prize-amount">$300 <span style="font-size:1rem; font-weight:400; color:var(--c-muted);">/ sem</span></div>
-      <div class="prize-desc">$4,200 MXN en total ($3,900 ya repartidos en Semanas 1 a 13). Al mánager con más puntos cada semana.</div>
+      <div class="prize-desc">$4,200 MXN en total ($4,200 ya repartidos en las 14 semanas regulares). ¡Fase regular completada!</div>
     </div>
     <div class="prize-box champ">
       <div class="prize-label">Gran Campeón 🏆</div>
@@ -47,16 +47,16 @@ export function renderPrizesTab(teams = [], league = {}, isPreDraft = false, wee
     </div>
   </div>
 
-  <!-- Podio de Premios Semana 13 (Última Concluida) -->
+  <!-- Podio de Premios Semana 14 (Última Concluida) -->
   <div class="card mb-1">
     <div class="section-head">
       <div>
-        <div class="section-title">🥇 Resultados de la Semana 13 (Concluida)</div>
+        <div class="section-title">🥇 Resultados de la Semana 14 (Cierre Regular)</div>
         <p style="color:var(--c-muted); font-size:.82rem; margin-top:.2rem;">
-          Ganador de los $300 MXN con gran sorpresa en la jornada y el sótano de la semana.
+          Último ganador semanal de los $300 MXN de la temporada regular y el sótano del cierre.
         </p>
       </div>
-      <span class="section-badge">Semana 13 Oficial</span>
+      <span class="section-badge">Semana 14 Oficial</span>
     </div>
 
     <div class="awards-row mb-1">
@@ -64,18 +64,18 @@ export function renderPrizesTab(teams = [], league = {}, isPreDraft = false, wee
         <div class="award-chip">
           <span class="award-chip-icon">🥇</span>
           <div>
-            <div class="award-chip-label">Mister Olympia • Semana 13</div>
-            <div class="award-chip-sub">¡Sorpresa total! carloverditraconis explota con 161.28 FPs y gana sus primeros $300 MXN</div>
+            <div class="award-chip-label">Mister Olympia • Semana 14</div>
+            <div class="award-chip-sub">¡Emi69Hb cierra en llamas con 181.54 FPs, gana sus segundos $300 MXN ($600 acumulados)!</div>
           </div>
         </div>
         <div class="award-body">
-          <img class="award-avatar" src="${teamMap[6]?.avatar || '/logo.jpg'}" alt="" onerror="this.src='/logo.jpg'">
+          <img class="award-avatar" src="${teamMap[11]?.avatar || '/logo.jpg'}" alt="" onerror="this.src='/logo.jpg'">
           <div class="award-team">
-            <div class="award-team-name">${teamMap[6]?.teamName || 'carloverditraconis'}</div>
-            <div class="award-mgr">${teamMap[6]?.displayName || 'carloverditraconis'}</div>
+            <div class="award-team-name">${teamMap[11]?.teamName || 'Emi69Hb'}</div>
+            <div class="award-mgr">${teamMap[11]?.displayName || 'Emi69Hb'}</div>
           </div>
           <div class="award-metric">
-            <div class="award-metric-val">161.28</div>
+            <div class="award-metric-val">181.54</div>
             <div class="award-metric-lbl">Puntos FPs</div>
           </div>
         </div>
@@ -85,7 +85,7 @@ export function renderPrizesTab(teams = [], league = {}, isPreDraft = false, wee
         <div class="award-chip">
           <span class="award-chip-icon">🤡</span>
           <div>
-            <div class="award-chip-label">Se Saltó Día de Pierna • Semana 13</div>
+            <div class="award-chip-label">Se Saltó Día de Pierna • Semana 14</div>
             <div class="award-chip-sub">Menor puntaje de la jornada</div>
           </div>
         </div>
@@ -96,12 +96,12 @@ export function renderPrizesTab(teams = [], league = {}, isPreDraft = false, wee
             <div class="award-mgr">${teamMap[12]?.displayName || 'DaniAlva08'}</div>
           </div>
           <div class="award-metric">
-            <div class="award-metric-val">58.80</div>
+            <div class="award-metric-val">46.20</div>
             <div class="award-metric-lbl">Puntos FPs</div>
           </div>
         </div>
         <div class="punishment-banner">
-          🤡 <strong>La Humillación Semanal:</strong> DaniAlva08 se desploma con solo 58.80 FPs ante MALIK BUSINESS y se queda con el sótano de la Semana 13. ¡A aguantar la carrilla en WhatsApp! 📉😂
+          🤡 <strong>La Humillación Semanal:</strong> DaniAlva08 repite en el sótano por segunda semana al hilo con solo 46.20 FPs frente a Carlosso en el cierre regular. ¡A aguantar la carrilla en WhatsApp! 📉😂
         </div>
       </div>
     </div>
@@ -113,10 +113,10 @@ export function renderPrizesTab(teams = [], league = {}, isPreDraft = false, wee
       <div>
         <div class="section-title">📜 Historial de Ganadores Semanales ($300 MXN) &amp; El Sótano</div>
         <p style="color:var(--c-muted); font-size:.82rem; margin-top:.2rem;">
-          Registro oficial semana a semana de quién se lleva el premio y quién se queda con la humillación de ser el último.
+          Registro oficial completo de las 14 semanas de temporada regular: ganadores de $300 MXN y el sótano semanal.
         </p>
       </div>
-      <span class="section-badge">$3,900 MXN Repartidos</span>
+      <span class="section-badge">$4,200 MXN Repartidos (100%)</span>
     </div>
 
     <div class="table-scroll">
@@ -288,10 +288,22 @@ export function renderPrizesTab(teams = [], league = {}, isPreDraft = false, wee
             <td class="num text-center" style="color:var(--c-muted);">58.80 FPs</td>
             <td class="text-center"><span style="background:rgba(16,185,129,.15); color:#34d399; padding:.15rem .45rem; border-radius:var(--r-pill); font-size:.75rem; font-weight:700;">✅ $300 Asignados</span></td>
           </tr>
-          <tr style="opacity:.6;">
-            <td style="font-weight:700;">Semana 14</td>
-            <td colspan="4" style="text-align:center; font-style:italic;">¡Última jornada regular! • Últimos $300 MXN semanales en juego</td>
-            <td class="text-center"><span style="background:rgba(245,158,11,.15); color:var(--gold-lt); padding:.15rem .45rem; border-radius:var(--r-pill); font-size:.75rem; font-weight:700;">⏳ Por jugar</span></td>
+          <tr>
+            <td style="font-weight:700; color:var(--gold-lt);">Semana 14</td>
+            <td>
+              <strong style="color:#fff;">Emi69Hb</strong> <span style="color:var(--c-muted); font-size:.8rem;">(Emi69Hb)</span>
+            </td>
+            <td class="num text-center" style="color:#34d399; font-weight:700;">181.54 FPs</td>
+            <td>
+              <span style="color:#f87171;">DaniAlva08</span>
+            </td>
+            <td class="num text-center" style="color:var(--c-muted);">46.20 FPs</td>
+            <td class="text-center"><span style="background:rgba(16,185,129,.15); color:#34d399; padding:.15rem .45rem; border-radius:var(--r-pill); font-size:.75rem; font-weight:700;">✅ $300 Asignados</span></td>
+          </tr>
+          <tr style="background:rgba(245,158,11,.08);">
+            <td style="font-weight:700; color:var(--gold-lt);">🏆 Playoffs</td>
+            <td colspan="4" style="text-align:center; font-weight:600; color:var(--gold-lt);">Semanas 15–17 • Gran Premio de $2,700 MXN al Campeón de la Liga</td>
+            <td class="text-center"><span style="background:rgba(245,158,11,.2); color:var(--gold-lt); padding:.15rem .45rem; border-radius:var(--r-pill); font-size:.75rem; font-weight:700;">🔥 En Juego</span></td>
           </tr>
         </tbody>
       </table>

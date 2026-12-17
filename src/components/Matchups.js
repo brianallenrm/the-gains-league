@@ -13,54 +13,92 @@ function getMatchupFlavor(mid, tA, tB, week = 4) {
     (tA?.rosterId === r1 && tB?.rosterId === r2) || (tA?.rosterId === r2 && tB?.rosterId === r1);
 
   // ==========================================
-  // SEMANA 14 (CIERRE DE TEMPORADA REGULAR)
+  // SEMANA 15 (PLAYOFFS — CUARTOS DE FINAL)
   // ==========================================
-  if (week === 14) {
-    // Carlosso (4-9) vs DaniAlva08 (4-9)
-    if (hasRosters(2, 12) || mid == 1) {
+  if (week === 15) {
+    // FRNKBEAR (8-6) vs Cee Dee'z Nuts (8-6) — Cuartos de Final #4 vs #5
+    if (hasRosters(5, 10) || mid == 1) {
       return {
-        tag: '📉 Cierre por el Honor',
-        subtitle: `${recordHeader} • Ambos empatados 4-9 cierran la campaña regular buscando despedirse con victoria y evitar el último sótano del año`,
-        glowClass: 'glow-slate'
-      };
-    }
-    // MALIK BUSINESS (7-6) vs Cee Dee'z Nuts (7-6)
-    if (hasRosters(3, 10) || mid == 2) {
-      return {
-        tag: '🔥 ¡MATAR O MORIR POR PLAYOFFS!',
-        subtitle: `${recordHeader} • Duelo directo con boleto en mano: ambos con 7-6, el ganador sella su pase a postemporada y el perdedor queda en la cuerda floja`,
+        tag: '🏆 PLAYOFFS • Cuartos de Final (#4 vs #5)',
+        subtitle: `${recordHeader} • Matar o morir: el ganador avanza a Semifinales para enfrentar al #1 Bowers Rangers (en descanso)`,
         glowClass: 'glow-gold'
       };
     }
-    // Osante (2-11) vs Emi69Hb (9-4)
-    if (hasRosters(4, 11) || mid == 3) {
+    // MALIK BUSINESS (7-7) vs Emi69Hb (10-4) — Cuartos de Final #3 vs #6
+    if (hasRosters(3, 11) || mid == 2) {
       return {
-        tag: '⚡ Asegurando el Podio',
-        subtitle: `${recordHeader} • Emi69Hb (9-4) busca cerrar con 10 triunfos y llegar en ritmo a playoffs ante un Osante que busca cerrar con dignidad`,
+        tag: '🏆 PLAYOFFS • Cuartos de Final (#3 vs #6)',
+        subtitle: `${recordHeader} • Emi69Hb (vigente Mr. Olympia) defiende su favoritismo ante MALIK BUSINESS; el ganador va contra #2 SanzFC`,
         glowClass: 'glow-emerald'
       };
     }
-    // versace4444 (7-6) vs SanzFC (11-2)
-    if (hasRosters(5, 9) || mid == 4) {
+    // Carlosso (5-9) vs Danbengoa (7-7) — Consolación
+    if (hasRosters(2, 7) || mid == 4) {
       return {
-        tag: '💣 Prueba de Fuego ante el #1',
-        subtitle: `${recordHeader} • versace4444 (7-6) se juega su clasificación frente al imparable líder SanzFC, que busca su 12va victoria consecutiva`,
+        tag: '🛡️ Bracket de Consolación',
+        subtitle: `${recordHeader} • Duelo por el honor y evitar el fondo en el bracket de consolación`,
+        glowClass: 'glow-blue'
+      };
+    }
+    // carloverditraconis (4-10) vs DonaldTrumpGoat (7-7) — Consolación
+    if (hasRosters(6, 8) || mid == 5) {
+      return {
+        tag: '👑 Bracket de Consolación',
+        subtitle: `${recordHeader} • El Campeón saliente DonaldTrumpGoat se quedó a 29 pts de playoffs y abre consolación ante carloverditraconis`,
         glowClass: 'glow-purple'
       };
     }
-    // carloverditraconis (4-9) vs DonaldTrumpGoat (6-7)
-    if (hasRosters(6, 8) || mid == 5) {
+  }
+
+  // ==========================================
+  // SEMANA 14 (RECAP CIERRE TEMPORADA REGULAR)
+  // ==========================================
+  if (week === 14) {
+    // Carlosso (171.88) vs DaniAlva08 (46.20)
+    if (hasRosters(2, 12) || mid == 1) {
       return {
-        tag: '👑 El Milagro del Campeón',
-        subtitle: `${recordHeader} • DonaldTrumpGoat (6-7) necesita ganar y esperar combinación ante el encendido Mr. Olympia de Semana 13, carloverditraconis`,
+        tag: '🔥 Cierre Explosivo (3W)',
+        subtitle: `${recordHeader} • Carlosso cerró con 171.88 FPs y 3 triunfos al hilo, mandando a DaniAlva08 (46.20) al último sótano regular`,
         glowClass: 'glow-cyan'
       };
     }
-    // Bowers Rangers (10-3) vs Danbengoa (7-6)
+    // MALIK BUSINESS (127.38) vs Cee Dee'z Nuts (155.52)
+    if (hasRosters(3, 10) || mid == 2) {
+      return {
+        tag: '⚔️ ¡Ambos a Playoffs!',
+        subtitle: `${recordHeader} • Cee Dee’z Nuts (155.52) aseguró el #4 (8-6), pero MALIK BUSINESS (127.38) salvó el 6to boleto por 29.18 pts sobre DonaldTrumpGoat`,
+        glowClass: 'glow-blue'
+      };
+    }
+    // Osante (88.66) vs Emi69Hb (181.54)
+    if (hasRosters(4, 11) || mid == 3) {
+      return {
+        tag: '🏆 Último Mr. Olympia Regular',
+        subtitle: `${recordHeader} • Emi69Hb cerró con 181.54 FPs para ganar los últimos $300 MXN semanales y llegar con 10-4 a Cuartos de Final`,
+        glowClass: 'glow-gold'
+      };
+    }
+    // FRNKBEAR (140.20) vs SanzFC (139.48)
+    if (hasRosters(5, 9) || mid == 4) {
+      return {
+        tag: '🤯 ¡Batacazo por 0.72 pts!',
+        subtitle: `${recordHeader} • FRNKBEAR (140.20) cortó la racha de 11 triunfos de SanzFC (139.48) por 0.72 pts, asegurando su pase a Playoffs como #5`,
+        glowClass: 'glow-purple'
+      };
+    }
+    // carloverditraconis (89.64) vs DonaldTrumpGoat (114.08)
+    if (hasRosters(6, 8) || mid == 5) {
+      return {
+        tag: '👑 A la Orilla del Milagro',
+        subtitle: `${recordHeader} • DonaldTrumpGoat (114.08) cumplió ganando para terminar 7-7, pero se quedó a 29.18 pts de desempate para defender la corona`,
+        glowClass: 'glow-slate'
+      };
+    }
+    // Bowers Rangers (156.94) vs Danbengoa (110.16)
     if (hasRosters(1, 7) || mid == 6) {
       return {
-        tag: '🚀 ¡TODO O NADA EN EL CIERRE!',
-        subtitle: `${recordHeader} • Bowers Rangers (10-3, +2,000 pts) busca recuperar la cima y cerrar fuerte ante un Danbengoa (7-6) obligado a ganar para entrar a playoffs`,
+        tag: '🚀 ¡CAMPEÓN TEMPORADA REGULAR (#1)!',
+        subtitle: `${recordHeader} • Bowers Rangers (156.94) venció a Danbengoa (110.16), recuperó la cima (11-3, 2,163.10 FPs) y amarró el #1 con Bye`,
         glowClass: 'glow-gold'
       };
     }
@@ -839,9 +877,10 @@ function getMatchupFlavor(mid, tA, tB, week = 4) {
 export function renderMatchupsCardsGrid(matchups = [], teams = [], week = 4) {
   const teamMap = Object.fromEntries(teams.map(t => [t.rosterId, t]));
 
-  // Agrupar por matchup_id
+  // Agrupar por matchup_id (ignorar equipos en BYE sin matchup_id en Playoffs)
   const pairs = {};
   matchups.forEach(m => {
+    if (m.matchup_id == null) return;
     if (!pairs[m.matchup_id]) pairs[m.matchup_id] = [];
     pairs[m.matchup_id].push(m);
   });
@@ -930,11 +969,11 @@ export function renderMatchupsCardsGrid(matchups = [], teams = [], week = 4) {
   }).join('');
 }
 
-export function renderMatchups(matchups = [], teams = [], week = 14, isPreDraft = false, league = {}, weeklyMatchups = {}, selectedWeek = null) {
+export function renderMatchups(matchups = [], teams = [], week = 15, isPreDraft = false, league = {}, weeklyMatchups = {}, selectedWeek = null) {
   const playoffCut = league?.settings?.playoff_teams || 6;
 
-  // Determinar semana a mostrar por defecto: Semana 14 (próxima) o seleccionada
-  const activeWeek = selectedWeek || week || 14;
+  // Determinar semana a mostrar por defecto: Semana 15 (Playoffs) o seleccionada
+  const activeWeek = selectedWeek || week || 15;
   const activeMatchups = (weeklyMatchups[activeWeek] && weeklyMatchups[activeWeek].length > 0)
     ? weeklyMatchups[activeWeek]
     : matchups;
@@ -1039,7 +1078,10 @@ export function renderMatchups(matchups = [], teams = [], week = 14, isPreDraft 
           💣 Semana 13 <span class="m-pill-status">Final</span>
         </button>
         <button class="m-week-pill ${activeWeek === 14 ? 'active' : ''}" data-week="14">
-          🔥 Semana 14 <span class="m-pill-status upcoming">Cierre</span>
+          🔥 Semana 14 <span class="m-pill-status">Final</span>
+        </button>
+        <button class="m-week-pill ${activeWeek === 15 ? 'active' : ''}" data-week="15">
+          🏆 Playoffs S15 <span class="m-pill-status upcoming">Cuartos</span>
         </button>
       </div>
     </div>
@@ -1054,9 +1096,9 @@ export function renderMatchups(matchups = [], teams = [], week = 14, isPreDraft 
   <div id="standings-capture-target" class="card mt-1 standings-capture-container">
     <div class="section-head">
       <div>
-        <div class="section-title">📊 Tabla de Posiciones Oficial (Semana 13 Concluida)</div>
+        <div class="section-title">📊 Tabla de Posiciones Oficial (Final Temporada Regular — Semana 14)</div>
         <p style="color:var(--c-muted); font-size:.82rem; margin-top:.2rem;">
-          Récord general tras 13 semanas completadas, puntos a favor/contra y presupuesto de waivers ($100 FAAB).
+          Clasificación final tras 14 semanas completadas, puntos a favor/contra y presupuesto de waivers ($100 FAAB).
         </p>
       </div>
       <div style="display:flex; align-items:center; gap:.6rem; flex-wrap:wrap;">
@@ -1114,11 +1156,11 @@ export function attachMatchupsEvents(container, weeklyMatchups, teams) {
         `;
 
         // Generar imagen profesional directamente en canvas sin bugs de CSS
-        const dataUrl = await generateStandingsImage(teams, 13, 6);
+        const dataUrl = await generateStandingsImage(teams, 14, 6);
 
         // Crear enlace de descarga automática
         const link = document.createElement('a');
-        link.download = `TheGainsLeague_Posiciones_Semana13.png`;
+        link.download = `TheGainsLeague_Posiciones_Semana14.png`;
         link.href = dataUrl;
         link.click();
 

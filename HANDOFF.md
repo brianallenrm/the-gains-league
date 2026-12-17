@@ -107,6 +107,17 @@ Cada vez que uno de los dos agentes trabaje en el proyecto o termine una tarea, 
 - **Archivos tocados**: `ESPNAPIService.swift` (ambas copias).
 - **Pendiente**: (1) orden de los jugadores en ESPN se ve raro (revisar `slotPositionName`/`parseRosterEntries` en `ESPNAPIService.swift`); (2) Yahoo: esperando aprobación del Client ID (1-2 semanas); páginas puente ya publicadas en the-gains-league.vercel.app; (3) soportar varias ligas ESPN sin pedir League ID.
 
+### [2026-12-16 22:40] — Antigravity
+- **Qué se hizo**:
+  1. Concluida la **Temporada Regular (Semana 14)** y arranque oficial de los **PLAYOFFS (Semana 15 — Cuartos de Final)**.
+  2. **¡Bowers Rangers es el Campeón de la Temporada Regular (#1 General, 11-3, 2,163.10 FPs)!** Tras vencer a Danbengoa (156.94 vs 110.16) y la caída de SanzFC ante FRNKBEAR por 0.72 pts (140.20 vs 139.48), Bowers Rangers recupera el #1 y descansa (BYE) en la Semana 15 junto con #2 SanzFC.
+  3. **Premios de la Semana 14 (Último premio semanal)**: Emi69Hb gana Mr. Olympia ($300 MXN con 181.54 FPs, acumulando $600 MXN). DaniAlva08 repite en el sótano con 46.20 FPs (sin mención de burpees). Se completó el 100% de la bolsa semanal ($4,200 MXN); ahora se juegan los $2,700 MXN del Gran Campeón en Playoffs.
+  4. **Fix en Playoffs**: Se filtraron equipos en `BYE` (`matchup_id == null`) en `Matchups.js` para evitar emparejamientos falsos durante Playoffs.
+  5. Actualizados `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js` (Cuartos de Final S15, recap S14, descarga HD Semana 14).
+  6. Regenerados `LEAGUE_STATUS.md` y `league_snapshot.json`, build verificado y desplegado a GitHub/Vercel en branch `main`.
+- **Archivos tocados**: `LEAGUE_STATUS.md`, `league_snapshot.json`, `src/components/Hero.js`, `src/components/PrizesTab.js`, `src/components/Matchups.js`, `HANDOFF.md`.
+- **Estado de compilación**: `vite build` 100% exitoso.
+
 ### [2026-12-08 22:55] — Antigravity
 - **Qué se hizo**:
   1. Concluida la Semana 13 de la NFL y transición completa a la **Semana 14 (Cierre de Temporada Regular)**.
