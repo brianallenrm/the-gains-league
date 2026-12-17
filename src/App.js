@@ -2,14 +2,16 @@ import { loadLeagueData } from './api/sleeper.js';
 import { renderHeader }      from './components/Header.js';
 import { renderHero }        from './components/Hero.js';
 import { renderMatchups, attachMatchupsEvents } from './components/Matchups.js';
+import { renderPlayoffBracket } from './components/PlayoffBracket.js';
 import { renderDraftRecapTab, attachDraftRecapEvents }  from './components/DraftRecap.js';
 import { renderMarket }      from './components/TrendingMarket.js';
 import { renderRules, attachRulesModalEvents } from './components/RulesSummary.js';
 import { renderPrizesTab }   from './components/PrizesTab.js';
 
 const TABS = [
+  { id: 'playoffs', icon: '🏆', label: 'Playoffs' },
   { id: 'matchups', icon: '⚔️', label: 'Enfrentamientos' },
-  { id: 'recap',    icon: '🏆', label: 'Draft Recap' },
+  { id: 'recap',    icon: '📋', label: 'Draft Recap' },
   { id: 'market',   icon: '📈', label: 'Mercado' },
   { id: 'rules',    icon: '📜', label: 'Reglamento' },
   { id: 'prizes',   icon: '💰', label: 'Premios' },
@@ -18,7 +20,7 @@ const TABS = [
 class GainsLeagueApp {
   constructor(root) {
     this.root     = root;
-    this.tab      = 'matchups';
+    this.tab      = 'playoffs';
     this.data     = null;
     this.loading  = true;
     this.error    = null;
@@ -65,8 +67,10 @@ class GainsLeagueApp {
   getTabContent() {
     const d = this.data;
     switch (this.tab) {
+      case 'playoffs':
+        return renderPlayoffBracket(d.winnersBracket, d.teams, d.weeklyMatchups, d.currentWeek || 15);
       case 'matchups':
-        return renderMatchups(d.matchups, d.teams, d.currentWeek || 3, d.isPreDraft, d.league, d.weeklyMatchups);
+        return renderMatchups(d.matchups, d.teams, d.currentWeek || 15, d.isPreDraft, d.league, d.weeklyMatchups);
       case 'recap':
         return renderDraftRecapTab(d.teams);
       case 'market':

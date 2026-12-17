@@ -40,6 +40,8 @@ export const getUsers       = () => apiFetch(`/league/${LEAGUE_ID}/users`, []);
 export const getRosters     = () => apiFetch(`/league/${LEAGUE_ID}/rosters`, []);
 export const getNflState    = () => apiFetch(`/state/nfl`, { week: 1, season_type: "pre", season: "2026" });
 export const getMatchups    = (w) => apiFetch(`/league/${LEAGUE_ID}/matchups/${w}`, []);
+export const getWinnersBracket = () => apiFetch(`/league/${LEAGUE_ID}/winners_bracket`, []);
+export const getLosersBracket  = () => apiFetch(`/league/${LEAGUE_ID}/losers_bracket`, []);
 export const getTransactions= (w) => apiFetch(`/league/${LEAGUE_ID}/transactions/${w}`, []);
 export const getTrending    = (type, limit = 10) =>
   apiFetch(`/players/nfl/trending/${type}?lookback_hours=24&limit=${limit}`, []);
@@ -143,18 +145,20 @@ export async function loadLeagueData() {
   const currentWeek = (nflState?.leg || nflState?.week || 1);
   const isPreDraft  = league.status === "pre_draft";
 
-  // Cargar matchups de todas las semanas jugadas/activas
-  const maxWeek = Math.max(1, Math.min(14, currentWeek));
+  // Cargar matchups de todas las semanas jugadas/activas (incluyendo Playoffs 15-17)
+  const maxWeek = Math.max(1, Math.min(17, currentWeek));
   const weekList = Array.from({ length: maxWeek }, (_, i) => i + 1);
 
-  // Carga paralela de datos semanales + base de jugadores
-  const [matchupsResults, txCurrent, txPrev, rawAdds, rawDrops, playerDb] = await Promise.all([
+  // Carga paralela de datos semanales + bracket de playoffs + base de jugadores
+  const [matchupsResults, txCurrent, txPrev, rawAdds, rawDrops, playerDb, winnersBracket, losersBracket] = await Promise.all([
     isPreDraft ? [] : Promise.all(weekList.map(w => getMatchups(w))),
     isPreDraft ? [] : getTransactions(currentWeek),
     (isPreDraft || currentWeek <= 1) ? [] : getTransactions(currentWeek - 1),
     getTrending("add", 10),
     getTrending("drop", 10),
-    getPlayerDatabase()
+    getPlayerDatabase(),
+    isPreDraft ? [] : getWinnersBracket(),
+    isPreDraft ? [] : getLosersBracket()
   ]);
 
   const weeklyMatchups = {};
@@ -185,6 +189,7 @@ export async function loadLeagueData() {
   return {
     league, users, rosters, teams, userMap, playerDb,
     nflState, currentWeek, isPreDraft,
-    matchups, weeklyMatchups, transactions, trendingAdds, trendingDrops,
+    matchups, weeklyMatchups, winnersBracket, losersBracket,
+    transactions, trendingAdds, trendingDrops,
   };
 }

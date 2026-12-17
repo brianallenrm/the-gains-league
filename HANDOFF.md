@@ -107,6 +107,14 @@ Cada vez que uno de los dos agentes trabaje en el proyecto o termine una tarea, 
 - **Archivos tocados**: `ESPNAPIService.swift` (ambas copias).
 - **Pendiente**: (1) orden de los jugadores en ESPN se ve raro (revisar `slotPositionName`/`parseRosterEntries` en `ESPNAPIService.swift`); (2) Yahoo: esperando aprobación del Client ID (1-2 semanas); páginas puente ya publicadas en the-gains-league.vercel.app; (3) soportar varias ligas ESPN sin pedir League ID.
 
+### [2026-12-16 22:48] — Antigravity
+- **Qué se hizo**:
+  1. Agregada nueva pestaña **🏆 Playoffs** (como vista principal activa en postemporada) con un **Bracket visual estilo Sleeper** conectado en tiempo real al endpoint `winners_bracket` de Sleeper API.
+  2. El bracket muestra **Ronda 1 (Semana 15)** con los BYE de `#1 Bowers Rangers` y `#2 SanzFC` más los dos Cuartos de Final, **Semifinales (Semana 16)**, **Gran Final (Semana 17)** con conectores visuales de árbol, y los duelos de **5to Lugar** y **3er Lugar**.
+  3. Actualizado `src/api/sleeper.js` para descargar semanas hasta la 17 (antes topaba en 14) y consumir `winners_bracket` / `losers_bracket`.
+- **Archivos tocados**: `src/components/PlayoffBracket.js`, `src/api/sleeper.js`, `src/App.js`, `src/styles/main.css`, `HANDOFF.md`.
+- **Estado de compilación**: `vite build` 100% exitoso.
+
 ### [2026-12-16 22:40] — Antigravity
 - **Qué se hizo**:
   1. Concluida la **Temporada Regular (Semana 14)** y arranque oficial de los **PLAYOFFS (Semana 15 — Cuartos de Final)**.
