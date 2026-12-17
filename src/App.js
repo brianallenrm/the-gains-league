@@ -68,7 +68,7 @@ class GainsLeagueApp {
     const d = this.data;
     switch (this.tab) {
       case 'playoffs':
-        return renderPlayoffBracket(d.winnersBracket, d.teams, d.weeklyMatchups, d.currentWeek || 15);
+        return renderPlayoffBracket(d.winnersBracket, d.teams, d.weeklyMatchups, d.currentWeek || 15, d.losersBracket);
       case 'matchups':
         return renderMatchups(d.matchups, d.teams, d.currentWeek || 15, d.isPreDraft, d.league, d.weeklyMatchups);
       case 'recap':

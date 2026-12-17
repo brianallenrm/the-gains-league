@@ -63,11 +63,12 @@ function renderMatchBox(topHtml, bottomHtml, extraClass = '') {
     </div>`;
 }
 
-export function renderPlayoffBracket(winnersBracket = [], teams = [], weeklyMatchups = {}, currentWeek = 15) {
+export function renderPlayoffBracket(winnersBracket = [], teams = [], weeklyMatchups = {}, currentWeek = 15, losersBracket = []) {
   const teamMap = Object.fromEntries((teams || []).map(t => [t.rosterId, t]));
 
-  // Mapear cada partido del winners_bracket por su id `m`
+  // Mapear cada partido del winners_bracket y losers_bracket por su id `m`
   const byM = Object.fromEntries((winnersBracket || []).map(b => [b.m, b]));
+  const byL = Object.fromEntries((losersBracket || []).map(b => [b.m, b]));
 
   // Fallbacks seguros con la estructura real de 6 equipos si la API tarda o está vacía
   const m1 = byM[1] || { m: 1, r: 1, t1: 10, t2: 5, w: null, l: null }; // #4 vs #5 (Semana 15)
@@ -128,6 +129,43 @@ export function renderPlayoffBracket(winnersBracket = [], teams = [], weeklyMatc
   // Partidos de Posición (5to y 3er Lugar)
   const fifthCard = buildMatchCard(m5, 16, { label: 'TBD', sub: 'Perdedor Ronda 1' }, { label: 'TBD', sub: 'Perdedor Ronda 1' });
   const thirdCard = buildMatchCard(m7, 17, { label: 'TBD', sub: 'Perdedor Ronda 2' }, { label: 'TBD', sub: 'Perdedor Ronda 2' });
+
+  // ── TOILET BOWL (Losers Bracket — Los 6 de abajo) ──────────
+  const l1 = byL[1] || { m: 1, r: 1, t1: 2, t2: 7, w: null, l: null };  // #9 Carlosso vs #8 Danbengoa
+  const l2 = byL[2] || { m: 2, r: 1, t1: 8, t2: 6, w: null, l: null };  // #7 DonaldTrumpGoat vs #10 carloverditraconis
+  const l3 = byL[3] || { m: 3, r: 2, t1: 4, t2: null, w: null, l: null }; // #12 Osante vs R1
+  const l4 = byL[4] || { m: 4, r: 2, t1: 12, t2: null, w: null, l: null }; // #11 DaniAlva08 vs R1
+  const l5 = byL[5] || { m: 5, r: 2, t1: null, t2: null, w: null, l: null, p: 5 };
+  const l6 = byL[6] || { m: 6, r: 3, t1: null, t2: null, w: null, l: null, p: 1 };
+  const l7 = byL[7] || { m: 7, r: 3, t1: null, t2: null, w: null, l: null, p: 3 };
+
+  const seed12 = teamMap[l3.t1] || teams[11];
+  const seed11 = teamMap[l4.t1] || teams[10];
+
+  const lBye1Card = renderMatchBox(
+    renderTeamSlot({ team: seed12, score: null }),
+    renderTeamSlot({ isBye: true }),
+    'pb-match-bye'
+  );
+  const lR1M1Card = buildMatchCard(l1, 15, { label: 'Sembrado #9', sub: 'Ronda 1' }, { label: 'Sembrado #8', sub: 'Ronda 1' });
+  const lBye2Card = renderMatchBox(
+    renderTeamSlot({ team: seed11, score: null }),
+    renderTeamSlot({ isBye: true }),
+    'pb-match-bye'
+  );
+  const lR1M2Card = buildMatchCard(l2, 15, { label: 'Sembrado #7', sub: 'Ronda 1' }, { label: 'Sembrado #10', sub: 'Ronda 1' });
+
+  const lR2M3Card = buildMatchCard(l3, 16, { label: '#12 General', sub: 'Descanso R1' }, { label: 'TBD', sub: 'Avanza Ronda 1' });
+  const lR2M4Card = buildMatchCard(l4, 16, { label: '#11 General', sub: 'Descanso R1' }, { label: 'TBD', sub: 'Avanza Ronda 1' });
+
+  const toiletFinalCard = buildMatchCard(
+    l6, 17,
+    { label: 'TBD', sub: 'Finalista Toilet Bowl' },
+    { label: 'TBD', sub: 'Finalista Toilet Bowl' },
+    'pb-match-toilet'
+  );
+  const lFifthCard = buildMatchCard(l5, 16, { label: 'TBD', sub: 'Ronda 1' }, { label: 'TBD', sub: 'Ronda 1' });
+  const lThirdCard = buildMatchCard(l7, 17, { label: 'TBD', sub: 'Ronda 2' }, { label: 'TBD', sub: 'Ronda 2' });
 
   const roundLabel = currentWeek >= 17 ? 'Gran Final • Semana 17'
     : currentWeek === 16 ? 'Semifinales • Semana 16'
@@ -226,6 +264,103 @@ export function renderPlayoffBracket(winnersBracket = [], teams = [], weeklyMatc
             <div class="pb-round-sub">(Semana 17)</div>
           </div>
           ${thirdCard}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header de Toilet Bowl (Consolación) -->
+  <div class="card mb-1 mt-1" style="background: linear-gradient(135deg, rgba(239,68,68,.14) 0%, rgba(30,41,59,.45) 100%); border: 1px solid rgba(239,68,68,.32); padding: 1.35rem 1.5rem; margin-top: 1.75rem;">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap;">
+      <div>
+        <div style="font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:#fca5a5; margin-bottom:.25rem;">
+          🚽 Bracket de Consolación • Los 6 Eliminados
+        </div>
+        <h2 style="font-family:var(--font-head); font-size:1.45rem; color:#fff; text-transform:uppercase; letter-spacing:.02em; line-height:1.15;">
+          Toilet Bowl — La Batalla por Evitar el Sótano
+        </h2>
+        <p style="font-size:.84rem; color:var(--c-muted); margin-top:.3rem; max-width:640px; line-height:1.5;">
+          Aquí nadie se salva de la carrilla: los 6 equipos eliminados compiten por el honor y por no quedarse con la corona del último lugar.
+        </p>
+      </div>
+      <span style="background:rgba(239,68,68,.15); border:1px solid rgba(239,68,68,.35); color:#fca5a5; font-family:var(--font-head); font-size:.88rem; padding:.4rem .95rem; border-radius:var(--r-pill); font-weight:700;">
+        🤡 Zona de Consolación
+      </span>
+    </div>
+  </div>
+
+  <!-- Bracket Toilet Bowl -->
+  <div class="card pb-wrapper pb-wrapper-toilet">
+    <div class="pb-scroll">
+      <div class="pb-tree">
+        <!-- Columna 1: Ronda 1 -->
+        <div class="pb-col">
+          <div class="pb-col-head">
+            <div class="pb-round-title">RONDA 1</div>
+            <div class="pb-round-sub">(Semana 15)</div>
+          </div>
+          <div class="pb-col-body pb-r1-body">
+            <div class="pb-pair-group">
+              ${lBye1Card}
+              ${lR1M1Card}
+            </div>
+            <div class="pb-pair-group">
+              ${lBye2Card}
+              ${lR1M2Card}
+            </div>
+          </div>
+        </div>
+
+        <!-- Conectores R1 -> R2 -->
+        <div class="pb-connectors pb-conn-r1">
+          <div class="pb-fork"></div>
+          <div class="pb-fork"></div>
+        </div>
+
+        <!-- Columna 2: Ronda 2 -->
+        <div class="pb-col">
+          <div class="pb-col-head">
+            <div class="pb-round-title">RONDA 2</div>
+            <div class="pb-round-sub">(Semana 16)</div>
+          </div>
+          <div class="pb-col-body pb-r2-body">
+            ${lR2M3Card}
+            ${lR2M4Card}
+          </div>
+        </div>
+
+        <!-- Conectores R2 -> Final -->
+        <div class="pb-connectors pb-conn-r2">
+          <div class="pb-fork pb-fork-tall"></div>
+        </div>
+
+        <!-- Columna 3: Final Toilet Bowl -->
+        <div class="pb-col">
+          <div class="pb-col-head">
+            <div class="pb-round-title pb-title-red">🚽 TOILET BOWL</div>
+            <div class="pb-round-sub">(Semana 17)</div>
+          </div>
+          <div class="pb-col-body pb-r3-body">
+            ${toiletFinalCard}
+          </div>
+        </div>
+      </div>
+
+      <!-- Partidos de Posición Consolación -->
+      <div class="pb-placement-row">
+        <div class="pb-placement-col">
+          <div class="pb-col-head">
+            <div class="pb-round-title">7MO LUGAR</div>
+            <div class="pb-round-sub">(Semana 16)</div>
+          </div>
+          ${lFifthCard}
+        </div>
+        <div class="pb-placement-col">
+          <div class="pb-col-head">
+            <div class="pb-round-title">9NO LUGAR</div>
+            <div class="pb-round-sub">(Semana 17)</div>
+          </div>
+          ${lThirdCard}
         </div>
       </div>
     </div>

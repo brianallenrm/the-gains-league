@@ -2952,3 +2952,16 @@ tr.eliminated td { opacity: .7; }
   display: flex;
   flex-direction: column;
 }
+
+.pb-title-red {
+  color: #f87171;
+}
+
+.pb-wrapper-toilet {
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+.pb-match-toilet {
+  border-color: rgba(239, 68, 68, 0.5);
+  box-shadow: 0 0 24px rgba(239, 68, 68, 0.14), 0 8px 24px rgba(0, 0, 0, 0.35);
+}
